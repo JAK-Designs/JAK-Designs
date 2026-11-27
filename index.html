@@ -2,23 +2,22 @@
 <html lang="en-IN">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f6f5ec">
-  <meta name="description" content="JAK DESIGNS — printing and creative design studio in Thoothukudi. Try online print design tools, animal and bird colouring, and five browser mini games from JAK DESIGNS, Thoothukudi." />
-  <meta name="keywords" content="JAK DESIGNS, printing Thoothukudi, visiting cards, flex banners, stickers, labels, invitations, medals, mementos, graphic design" />
-  <meta name="author" content="JAK DESIGNS">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <link rel="canonical" href="https://jakdesigns.in/">
+  <meta name="theme-color" content="#f8f7f0">
+  <meta name="description" content="Explore visiting cards, flex banners, stickers, invitations, awards and graphic design from JAK Designs in Thoothukudi. Build a print brief and request a quote.">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="JAK DESIGNS | Creative Printing Studio">
-  <meta property="og:description" content="Create print previews, colour animals and birds, play mini games and enquire with JAK DESIGNS, Thoothukudi.">
+  <meta property="og:title" content="JAK Designs | Print &amp; Design Studio, Thoothukudi">
+  <meta property="og:description" content="Explore visiting cards, flex banners, stickers, invitations, awards and graphic design from JAK Designs in Thoothukudi. Build a print brief and request a quote.">
   <meta property="og:url" content="https://jakdesigns.in/">
-  <meta name="twitter:card" content="summary">
-  <title>JAK DESIGNS | Creative Printing Studio, Thoothukudi</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Sora:wght@400;500;600;700;800&family=Noto+Sans+Tamil:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <meta property="og:image" content="https://jakdesigns.in/jak-print-studio.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>JAK Designs | Print & Design Studio, Thoothukudi</title>
+  <link rel="icon" href="jak-mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="customer-logos.css">
+  <script type="module" src="app.js"></script>
+  <script type="module" src="customer-logos.js"></script>
   <script type="application/ld+json">
   {
     "@context":"https://schema.org",
@@ -39,235 +38,156 @@
   }
   </script>
 </head>
-<body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <div class="announcement"><span>JAK DESIGNS <i>·</i> CREATIVE PRINT STUDIO</span><span>THOOTHUKUDI, TAMIL NADU <i>·</i> INDIA</span></div>
-
-  <header class="site-header" id="siteHeader">
-    <div class="container nav-wrap">
-      <a class="brand" href="#home" aria-label="JAK DESIGNS home">
-        <span class="brand-symbol">J<span>.</span></span>
-        <span class="brand-word">JAK DESIGNS<small>DESIGN · PRINT · CREATE</small></span>
+<body id="home">
+  <svg class="symbol-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M19 10c0 5-7 10-7 10S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.3"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="5.8"/><path d="m15 15 5 5"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M20 11.5a8 8 0 0 1-8 8 8.2 8.2 0 0 1-3.6-.8L4 20l1.2-4.1A8 8 0 1 1 20 11.5Z"/><path d="M8.5 11.5h7"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M7.3 4.5 4.7 6.2c-1.9 2 1 7.5 4 10.4s7.9 5.1 9.7 3.3l1.4-2.8-4.3-3-2 2c-1.8-.7-4.1-3-4.8-4.8l1.9-2-3.3-4.8Z"/></symbol>
+    <symbol id="i-ruler" viewBox="0 0 24 24"><path d="m4 15 11-11 5 5L9 20l-5-5Zm8-8 2 2m-5 1 2 2m-5 1 2 2"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 2v20M2 12h20M5 5l14 14M5 19 19 5"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 8h16M4 16h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="11" height="12" rx="2"/><path d="M15 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></symbol>
+  </svg>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#home" aria-label="JAK Designs home">
+        <img src="jak-gold-wordmark.webp" width="432" height="201" alt="">
+        <small>CREATIVE PRINT STUDIO</small>
       </a>
-      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="mainNav"><span></span><span></span></button>
-      <nav class="main-nav" id="mainNav" aria-label="Main navigation">
-        <a href="#home">Home</a><a href="#services">Services</a><a href="#playground">Create</a><a href="#mini-arcade">Mini Games</a><a href="#about">About</a><a href="#customers">Customers</a><a href="#contact">Contact</a>
-        <a class="nav-cta" href="https://wa.me/919486162549?text=Hello%20JAK%20DESIGNS%2C%20I%20would%20like%20a%20quote." target="_blank" rel="noopener">Get a Quote <span>↗</span></a>
+      <nav id="nav" aria-label="Main navigation">
+        <a href="#services">Services</a>
+        <a href="#tools">Print tools</a>
+        <a href="play.html">Play Corner</a>
+        <a href="#customers">Customers</a>
+        <a href="#contact">Contact</a>
       </nav>
+      <div class="header-actions">
+        <a class="button button-lime header-quote" href="#quote">Get a quote <svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></a>
+        <button class="icon-button menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg></button>
+      </div>
     </div>
   </header>
-
   <main id="main">
-    <section class="hero" id="home">
-      <div class="hero-shape shape-one"></div><div class="hero-shape shape-two"></div><div class="hero-gridline"></div>
-      <div class="container hero-inner">
-        <div class="hero-copy">
-          <div class="eyebrow"><span class="eyebrow-dot"></span> YOUR IDEA DESERVES TO BE SEEN</div>
-          <h1>Make it.<br><span class="hero-accent">Print it.</span><br>Make it <span class="hero-matter">matter.</span></h1>
-          <p>Creative design and printing for businesses, celebrations and everyday ideas. Pick an animal, choose a colour and enjoy your own little colouring studio.</p>
-          <div class="hero-actions"><a class="button button-primary" href="#hero-color-tools">Try Animal Colouring <span>↘</span></a><a class="button button-text" href="#services">Discover our services <span>↗</span></a></div>
-          <div class="hero-meta"><span>PRINTING</span><b>✳</b><span>CREATIVE DESIGN</span><b>✳</b><span>THOOTHUKUDI</span></div>
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow location"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg> THOOTHUKUDI, TAMIL NADU</p>
+        <h1 id="hero-title">Make it.<br>Print it.<br>Make it <span>matter.</span></h1>
+        <p class="hero-description">Creative design and printing for your business, celebrations and everyday ideas.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#services">Explore services <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="text-link" href="#quote">Get a quote <svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></a>
         </div>
-        <div class="hero-art coloring-art" aria-label="JAK DESIGNS animal and bird colouring studio">
-          <div class="hero-disc color-disc" aria-label="Animal colouring canvas">
-            <svg id="hero-coloring-svg" class="hero-coloring-svg" viewBox="0 0 420 420" role="img" aria-label="Detailed full-body animal and bird colouring illustration with leaves"></svg>
-            <i aria-hidden="true">✳</i>
+      </div>
+      <figure class="hero-figure">
+        <div class="hero-art">
+          <img src="jak-print-studio.webp" srcset="jak-print-studio-small.webp 600w, jak-print-studio.webp 1000w" sizes="(min-width: 610px) 48vw, 94vw" width="1000" height="790" fetchpriority="high" alt="Illustrative print samples including teal visiting cards, an ivory invitation and lime labels">
+        </div>
+        <figcaption><span><span class="fig-dot"></span> JAK PRINT STUDIO</span><span>01 / ILLUSTRATIVE SAMPLES</span></figcaption>
+      </figure>
+    </section>
+    <div class="quick-band">
+      <div class="wrap quick-inner">
+        <a href="#services"><svg class="icon" aria-hidden="true"><use href="#i-spark"/></svg><span>Design & print</span><svg class="icon quick-arrow"><use href="#i-up"/></svg></a>
+        <a href="#tools"><svg class="icon" aria-hidden="true"><use href="#i-ruler"/></svg><span>Size guide</span><svg class="icon quick-arrow"><use href="#i-up"/></svg></a>
+        <a href="#contact"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg><span>Visit the studio</span><svg class="icon quick-arrow"><use href="#i-up"/></svg></a>
+      </div>
+    </div>
+
+    <section id="services" class="wrap section" aria-labelledby="services-title">
+      <div class="section-heading catalog-heading">
+        <div><p class="eyebrow section-label"><span>01</span> THE PRINT CATALOGUE</p>
+        <h2 id="services-title">What are we making?</h2>
+        <p>Explore print options, see a sample and build a brief for your project.</p></div>
+        <label class="search-box"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><span class="sr-only">Search services</span><input id="service-search" type="search" placeholder="Search cards, posters, bags…" autocomplete="off"></label>
+      </div>
+      <div class="catalog-controls">
+        <div class="filters" role="group" aria-label="Filter services">
+          <button type="button" data-filter="all" aria-pressed="true">All services</button>
+          <button type="button" data-filter="business" aria-pressed="false">Business</button>
+          <button type="button" data-filter="display" aria-pressed="false">Display</button>
+          <button type="button" data-filter="events" aria-pressed="false">Events</button>
+          <button type="button" data-filter="design" aria-pressed="false">Design</button>
+        </div>
+        <p id="result-count" role="status"></p>
+      </div>
+      <div class="service-grid" id="service-grid"></div>
+      <div class="empty-state" id="empty-state" hidden><h3>No services match your search</h3><p>Try a product name such as “banner” or clear your filters.</p><button class="button button-outline" id="clear-search" type="button">Clear search and filters</button></div>
+      <noscript><p>We make visiting cards, business stationery, flex banners, sign boards, stickers, invitations, certificates, awards, brochures, ID cards, bill books, photo frames, printed bags, calendars, booklets and custom designs. <a href="https://wa.me/919486162549">Ask us on WhatsApp</a>.</p></noscript>
+    </section>
+
+    <section id="tools" class="tools-section" aria-labelledby="tools-title">
+      <div class="wrap section">
+        <div class="section-heading"><p class="eyebrow section-label"><span>02</span> PRINT TOOLS</p><h2 id="tools-title">Plan your print.</h2><p>Check a banner size or see what to share before you request a quote.</p></div>
+        <div class="tool-grid">
+          <div class="tool-card">
+            <div class="tool-icon"><svg class="icon" aria-hidden="true"><use href="#i-ruler"/></svg></div>
+            <h3>Banner size calculator</h3>
+            <p>Enter the width and height to calculate the print area.</p>
+            <form id="area-form">
+              <div class="area-inputs">
+                <label>Width<input id="area-width" type="number" inputmode="decimal" value="6" min="0.01" max="10000" step="any" required></label>
+                <label>Height<input id="area-height" type="number" inputmode="decimal" value="3" min="0.01" max="10000" step="any" required></label>
+                <label>Unit<select id="area-unit"><option value="ft">Feet</option><option value="in">Inches</option><option value="cm">cm</option></select></label>
+              </div>
+              <div class="area-result"><output id="area-result" aria-live="polite" for="area-width area-height area-unit">18 sq ft</output><button class="text-link" type="submit">Use size in quote <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button></div>
+            </form>
           </div>
-          <div class="hero-sticker sticker-top">PICK A COLOUR<br>MAKE IT YOURS</div>
-          <div class="hero-sticker sticker-bottom">COLOUR<br>YOUR WORLD. <span>✳</span></div>
-          <div class="hero-orbit"></div>
-          <div class="hero-art-note" id="animal-art-note">ANIMAL COLOURING / LION</div>
-          <div class="hero-color-tools" id="hero-color-tools">
-            <div class="animal-picker" role="group" aria-label="Choose an animal or bird">
-              <button type="button" class="animal-pick active" data-animal="lion" aria-pressed="true">Lion</button>
-              <button type="button" class="animal-pick" data-animal="elephant" aria-pressed="false">Elephant</button>
-              <button type="button" class="animal-pick" data-animal="butterfly" aria-pressed="false">Butterfly</button>
-              <button type="button" class="animal-pick" data-animal="parrot" aria-pressed="false">Parrot</button>
-              <button type="button" class="animal-pick" data-animal="peacock" aria-pressed="false">Peacock</button>
-              <button type="button" class="animal-pick" data-animal="tiger" aria-pressed="false">Tiger</button>
-            </div>
-            <div class="colour-studio-row">
-              <div class="colour-wheel-wrap">
-                <button type="button" class="colour-wheel" id="animal-colour-wheel" aria-label="Choose a colour from the full colour wheel" title="Tap the colour wheel">
-                  <span class="wheel-centre" id="animal-colour-chip"></span>
-                </button>
-                <span class="wheel-caption">COLOUR WHEEL</span>
-              </div>
-              <div class="colour-adjust">
-                <label for="animal-colour-lightness">SHADE <strong id="animal-colour-hex">#D8ED77</strong></label>
-                <input id="animal-colour-lightness" type="range" min="25" max="85" value="65" aria-label="Adjust colour brightness">
-                <label class="custom-colour-label" for="animal-custom-colour">CUSTOM COLOUR</label>
-                <input id="animal-custom-colour" type="color" value="#d8ed77" aria-label="Choose any custom colour">
-              </div>
-              <div class="colour-actions">
-                <button type="button" id="animal-colour-undo" title="Undo last colour">↶ Undo</button>
-                <button type="button" id="animal-colour-reset" title="Reset this picture">Reset</button>
-                <button type="button" id="animal-colour-save" class="colour-save">↓ Save</button>
-              </div>
-            </div>
-            <div class="colour-status" id="animal-colour-status" aria-live="polite">Choose an animal or bird, select a colour and tap each outlined part. Legs, feathers, leaves and flowers can all be coloured.</div>
+          <div class="tool-card guide-card">
+            <div class="tool-icon"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></div>
+            <h3>Print checklist</h3>
+            <p>Have a file or still working on an idea? Here’s what helps us quote.</p>
+            <details><summary>What should I include in my brief?</summary><p>Tell us the product, finished size, quantity and when you need it. Add your preferred finish or material if you know it.</p></details>
+            <details><summary>Can you help with the design?</summary><p>Yes. Share your text, logo and any reference you like. We can discuss the design and review the artwork with you before printing.</p></details>
+            <details><summary>How can I share my artwork?</summary><p>Attach your file after opening the quote in WhatsApp. If you have a print-ready PDF, include it and tell us the finished size.</p></details>
           </div>
         </div>
       </div>
-      <div class="container hero-bottom"><span>SCROLL TO EXPLORE</span><span class="scroll-track"></span><span>DESIGN · PRINT · DELIVER</span></div>
     </section>
 
-    <div class="ticker" aria-label="Printing services"><div class="ticker-track"><span>VISITING CARDS</span><b>✳</b><span>FLEX & BANNERS</span><b>✳</b><span>STICKERS & LABELS</span><b>✳</b><span>INVITATIONS</span><b>✳</b><span>MEDALS & MEMENTOS</span><b>✳</b><span>GRAPHIC DESIGN</span><b>✳</b><span>VISITING CARDS</span><b>✳</b><span>FLEX & BANNERS</span><b>✳</b><span>STICKERS & LABELS</span><b>✳</b><span>INVITATIONS</span><b>✳</b><span>MEDALS & MEMENTOS</span><b>✳</b><span>GRAPHIC DESIGN</span><b>✳</b></div></div>
-
-    <section class="section services-section" id="services">
-      <div class="container">
-        <div class="section-heading"><div><span class="section-kicker">WHAT WE DO</span><h2>One studio.<br><span class="muted">Many ways to make a mark.</span></h2></div><p>From business essentials to event keepsakes, find the print and design service that fits your idea.</p></div>
-        <div class="service-list">
-          <a class="service-row" href="#playground" data-enquiry-product="Visiting Cards"><span class="service-num">01</span><span class="service-title">Business Printing</span><span class="service-desc">Visiting cards, letterheads, envelopes, ID cards and stationery.</span><span class="service-arrow">↗</span></a>
-          <a class="service-row" href="#playground" data-enquiry-product="Flex Banners"><span class="service-num">02</span><span class="service-title">Flex & Large Format</span><span class="service-desc">Event banners, wall posters, sign boards and promotional displays.</span><span class="service-arrow">↗</span></a>
-          <a class="service-row" href="#playground" data-enquiry-product="Stickers & Labels"><span class="service-num">03</span><span class="service-title">Stickers & Labels</span><span class="service-desc">Vinyl stickers, product labels and custom branding materials.</span><span class="service-arrow">↗</span></a>
-          <a class="service-row" href="#playground" data-enquiry-product="Invitation Cards"><span class="service-num">04</span><span class="service-title">Invitations & Events</span><span class="service-desc">Invitation cards, certificates and special event print products.</span><span class="service-arrow">↗</span></a>
-          <a class="service-row" href="#playground" data-enquiry-product="Medals & Mementos"><span class="service-num">05</span><span class="service-title">Medals & Mementos</span><span class="service-desc">Custom medals, trophies, plaques and recognition pieces.</span><span class="service-arrow">↗</span></a>
-          <a class="service-row" href="#playground" data-enquiry-product="Logo & Graphic Design"><span class="service-num">06</span><span class="service-title">Logo & Graphic Design</span><span class="service-desc">Brand identity, creative artwork and custom design.</span><span class="service-arrow">↗</span></a>
+    <section id="quote" class="quote-section" aria-labelledby="quote-title">
+      <div class="wrap quote-layout">
+        <div class="quote-intro">
+          <p class="eyebrow section-label"><span>03</span> GET A QUOTE</p>
+          <h2 id="quote-title">Tell us what you<br class="desktop-only"> have in mind.</h2>
+          <p>Build a short brief for the studio. Review the message, then send it in WhatsApp when you’re ready.</p>
+          <div class="quote-step"><span>1</span> Choose your print service</div>
+          <div class="quote-step"><span>2</span> Add size, quantity or notes</div>
+          <div class="quote-step"><span>3</span> Review your message</div>
         </div>
-      </div>
-    </section>
-
-    <section class="playground-section" id="playground">
-      <div class="container">
-        <div class="playground-heading"><div><span class="section-kicker">THE JAK INTERACTIVE STUDIO</span><h2>Don't just browse.<br><span>Make something.</span></h2><p>Try these mini tools, play with your ideas and send your design brief straight to us.</p></div><div class="playground-count"><strong>05</strong><span>WAYS TO<br>PLAY & CREATE</span></div></div>
-        <div class="playground-shell">
-          <div class="activity-tabs" role="tablist" aria-label="Creative activities">
-            <button class="activity-tab active" id="tab-card" role="tab" aria-selected="true" aria-controls="panel-card" data-tab="card"><span>01</span> Card Creator</button>
-            <button class="activity-tab" id="tab-banner" role="tab" aria-selected="false" aria-controls="panel-banner" data-tab="banner"><span>02</span> Banner Lab</button>
-            <button class="activity-tab" id="tab-sticker" role="tab" aria-selected="false" aria-controls="panel-sticker" data-tab="sticker"><span>03</span> Sticker Maker</button>
-            <button class="activity-tab" id="tab-size" role="tab" aria-selected="false" aria-controls="panel-size" data-tab="size"><span>04</span> Size Guide</button>
-            <button class="activity-tab" id="tab-enquiry" role="tab" aria-selected="false" aria-controls="panel-enquiry" data-tab="enquiry"><span>05</span> Quick Enquiry</button>
-          </div>
-
-          <section class="activity-panel active" id="panel-card" role="tabpanel" aria-labelledby="tab-card">
-            <div class="tool-intro"><div><span class="tool-kicker">MINI TOOL 01</span><h3>Your visiting card, your style.</h3><p>Enter your details, choose a colour and preview the front and back.</p></div><span class="tool-symbol">▤</span></div>
-            <div class="tool-grid">
-              <div class="tool-controls">
-                <label for="card-name">Name</label><input id="card-name" maxlength="28" value="Your Name" placeholder="Your name">
-                <label for="card-role">Designation / business</label><input id="card-role" maxlength="34" value="Creative Professional" placeholder="Your role">
-                <label for="card-phone">Phone</label><input id="card-phone" maxlength="22" value="+91 00000 00000" placeholder="Phone number">
-                <label for="card-extra">Email / website</label><input id="card-extra" maxlength="38" value="hello@example.com" placeholder="Email or website">
-                <span class="field-label">COLOUR PALETTE</span>
-                <div class="swatches" id="card-swatches"><button class="swatch selected" data-bg="#173f35" data-accent="#d8ed77" aria-label="Deep teal and lime"></button><button class="swatch" data-bg="#1f4d43" data-accent="#e9c58a" aria-label="Forest and gold"></button><button class="swatch" data-bg="#244b99" data-accent="#f4ca65" aria-label="Blue and yellow"></button><button class="swatch" data-bg="#9a4939" data-accent="#f7dfbd" aria-label="Terracotta and cream"></button></div>
-                <div class="tool-actions"><button class="small-button secondary" id="card-flip" type="button">View back ↻</button><button class="small-button primary" id="card-download" type="button">Download PNG ↓</button></div>
-              </div>
-              <div class="tool-preview"><div class="visiting-card" id="visiting-card"><div class="vc-brand">JAK<span> / </span>CREATIVE STUDIO</div><div><div class="vc-name" id="vc-name">Your Name</div><div class="vc-role" id="vc-role">Creative Professional</div></div><div class="vc-footer"><span id="vc-phone">+91 00000 00000</span><span id="vc-extra">hello@example.com</span></div></div><div class="preview-caption">LIVE PREVIEW <span id="card-side-label">FRONT / 01</span></div></div>
+        <div class="quote-card">
+          <form id="quote-form">
+            <h3>Your project brief</h3>
+            <div class="quote-fields">
+              <label class="wide">Service <span class="required">*</span><select id="quote-service" name="service" required><option value="">Choose a service</option><option value="custom">Something else / I need advice</option></select></label>
+              <label>Quantity <span class="optional">optional</span><input id="quote-quantity" name="quantity" type="number" inputmode="numeric" min="1" max="1000000" step="1" placeholder="e.g. 100"></label>
+              <label>Finished size <span class="optional">optional</span><input id="quote-size" name="size" type="text" maxlength="80" placeholder="e.g. 6 × 3 ft"></label>
+              <label class="wide">Project details <span class="optional">optional</span><textarea id="quote-details" name="details" maxlength="600" rows="3" placeholder="Finish, artwork, deadline, pickup or delivery…"></textarea></label>
             </div>
-          </section>
-
-          <section class="activity-panel" id="panel-banner" role="tabpanel" aria-labelledby="tab-banner" hidden>
-            <div class="tool-intro"><div><span class="tool-kicker">MINI TOOL 02</span><h3>Make your message bigger.</h3><p>Try a shop banner or offer headline. Change the wording and colours to preview the layout.</p></div><span class="tool-symbol">▰</span></div>
-            <div class="tool-grid">
-              <div class="tool-controls">
-                <label for="banner-title">Main headline</label><input id="banner-title" maxlength="42" value="GRAND OPENING!" placeholder="Your banner headline">
-                <label for="banner-subtitle">Supporting text</label><input id="banner-subtitle" maxlength="70" value="Special offers · Great quality · Visit us today" placeholder="Supporting message">
-                <label for="banner-format">Banner format</label><select id="banner-format"><option value="landscape">Landscape · 6 × 3 ft</option><option value="wide">Wide · 8 × 4 ft</option><option value="square">Square · 4 × 4 ft</option></select>
-                <span class="field-label">COLOUR THEME</span><div class="swatches" id="banner-swatches"><button class="swatch selected" data-bg="#173f35" data-fg="#f6f5ec" aria-label="Deep teal and ivory"></button><button class="swatch" data-bg="#1f4d43" data-fg="#e8efc8" aria-label="Green light"></button><button class="swatch" data-bg="#f0d66a" data-fg="#362b4d" aria-label="Yellow plum"></button><button class="swatch" data-bg="#9a4939" data-fg="#fff0d7" aria-label="Terracotta cream"></button></div>
-                <div class="tool-actions"><button class="small-button primary" id="banner-download" type="button">Download PNG ↓</button><button class="small-button secondary" id="banner-to-enquiry" type="button">Get a print quote ↗</button></div>
-              </div>
-              <div class="tool-preview banner-preview-wrap"><div class="banner-preview" id="banner-preview"><div class="banner-mini-brand">JAK DESIGNS <span>✳</span></div><div class="banner-title" id="banner-preview-title">GRAND OPENING!</div><div class="banner-subtitle" id="banner-preview-subtitle">Special offers · Great quality · Visit us today</div><div class="banner-bottom">MAKE YOUR MARK / THOOTHUKUDI</div></div><div class="preview-caption">BANNER MOCKUP <span id="banner-ratio-label">6 × 3 FT</span></div></div>
+            <button class="button button-lime quote-submit" type="submit">Review WhatsApp message <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+            <p class="field-note">You can review the message before opening WhatsApp.</p>
+          </form>
+          <div id="quote-review" hidden>
+            <h3 id="review-title" tabindex="-1">Your WhatsApp message</h3>
+            <label class="sr-only" for="message-preview">Quote message</label>
+            <textarea id="message-preview" readonly rows="7"></textarea>
+            <div class="review-actions">
+              <a id="whatsapp-message" class="button button-lime" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg> Open WhatsApp</a>
+              <button id="copy-message" class="button button-outline" type="button"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg> Copy</button>
             </div>
-          </section>
-
-          <section class="activity-panel" id="panel-sticker" role="tabpanel" aria-labelledby="tab-sticker" hidden>
-            <div class="tool-intro"><div><span class="tool-kicker">MINI TOOL 03</span><h3>A little sticker personality.</h3><p>Type a short word, choose a shape and colour, then preview your sticker design.</p></div><span class="tool-symbol">✳</span></div>
-            <div class="tool-grid">
-              <div class="tool-controls">
-                <label for="sticker-text">Sticker text</label><input id="sticker-text" maxlength="18" value="HELLO!" placeholder="Type your sticker text">
-                <label for="sticker-shape">Sticker shape</label><select id="sticker-shape"><option value="round">Circle</option><option value="square">Square</option><option value="pill">Rounded rectangle</option></select>
-                <span class="field-label">COLOUR</span><div class="swatches" id="sticker-swatches"><button class="swatch selected" data-bg="#d8ed77" data-fg="#173f35" aria-label="Lime and deep teal"></button><button class="swatch" data-bg="#173f35" data-fg="#fffef6" aria-label="Deep teal and ivory"></button><button class="swatch" data-bg="#b7d65e" data-fg="#173f35" aria-label="Fresh lime and teal"></button><button class="swatch" data-bg="#dce9f6" data-fg="#244b99" aria-label="Blue light"></button></div>
-                <div class="tool-actions"><button class="small-button primary" id="sticker-download" type="button">Download PNG ↓</button><button class="small-button secondary" id="sticker-to-enquiry" type="button">Get a print quote ↗</button></div>
-              </div>
-              <div class="tool-preview sticker-preview-wrap"><div class="sticker-stage"><div id="sticker-preview" class="sticker-shape">HELLO!</div></div><div class="preview-caption">STICKER PREVIEW <span>CUSTOM DESIGN</span></div></div>
-            </div>
-          </section>
-
-          <section class="activity-panel" id="panel-size" role="tabpanel" aria-labelledby="tab-size" hidden>
-            <div class="tool-intro"><div><span class="tool-kicker">MINI TOOL 04</span><h3>Find a size that fits.</h3><p>Explore common print sizes and see their approximate dimensions in millimetres and pixels at 300 DPI.</p></div><span class="tool-symbol">↔</span></div>
-            <div class="size-tool">
-              <div class="size-controls"><label for="size-category">Choose a product</label><select id="size-category"><option value="paper">Paper sizes</option><option value="card">Visiting card</option><option value="banner">Flex banner</option><option value="photo">Photo print</option></select><label for="size-option">Choose size</label><select id="size-option"></select></div>
-              <div class="size-result"><div class="size-paper-icon" id="size-shape"><span>A</span></div><div><span class="tool-kicker">SELECTED SIZE</span><h3 id="size-name">A4</h3><div class="measurements"><div><strong id="size-mm">210 × 297 mm</strong><small>PHYSICAL SIZE</small></div><div><strong id="size-px">2480 × 3508 px</strong><small>AT 300 DPI</small></div></div><p id="size-description">A practical size for documents, certificates and flyers.</p></div></div>
-              <p class="size-disclaimer">Sizes are reference dimensions. Final artwork size, bleed, safe area and material should be confirmed with JAK DESIGNS before printing.</p>
-              <button class="small-button primary" id="size-to-enquiry" type="button">Enquire about this size ↗</button>
-            </div>
-          </section>
-
-          <section class="activity-panel" id="panel-enquiry" role="tabpanel" aria-labelledby="tab-enquiry" hidden>
-            <div class="tool-intro"><div><span class="tool-kicker">MINI TOOL 05</span><h3>Tell us what you're planning.</h3><p>Build a quick print enquiry. We'll prepare your message so you can send it directly on WhatsApp.</p></div><span class="tool-symbol">↗</span></div>
-            <div class="enquiry-grid">
-              <div class="tool-controls enquiry-controls">
-                <label for="enquiry-name">Your name</label><input id="enquiry-name" maxlength="40" placeholder="Your name">
-                <label for="enquiry-product">What do you need?</label><select id="enquiry-product"><option>Visiting Cards</option><option>Flex Banners</option><option>Stickers & Labels</option><option>Invitation Cards</option><option>Certificates</option><option>Medals & Mementos</option><option>Logo & Graphic Design</option><option>Other Printing Work</option></select>
-                <div class="form-row"><div><label for="enquiry-qty">Quantity</label><input id="enquiry-qty" inputmode="numeric" value="100" maxlength="8"></div><div><label for="enquiry-size">Size / dimensions</label><input id="enquiry-size" maxlength="30" placeholder="e.g. 3.5 × 2 inch"></div></div>
-                <label for="enquiry-finish">Finish / material</label><select id="enquiry-finish"><option>Not sure — please suggest</option><option>Matte finish</option><option>Gloss finish</option><option>Without lamination</option><option>Vinyl sticker</option><option>Sunboard / foam board</option><option>Premium paper</option></select>
-                <label for="enquiry-notes">Additional details</label><textarea id="enquiry-notes" rows="3" maxlength="240" placeholder="Tell us about your design or requirement"></textarea>
-                <div class="tool-actions"><button class="small-button primary" id="build-enquiry" type="button">Prepare WhatsApp message ↗</button></div>
-              </div>
-              <div class="enquiry-summary"><span class="tool-kicker">YOUR ENQUIRY SUMMARY</span><div class="summary-line"><small>PRODUCT</small><strong id="summary-product">Visiting Cards</strong></div><div class="summary-line"><small>QUANTITY</small><strong id="summary-qty">100</strong></div><div class="summary-line"><small>SIZE</small><strong id="summary-size">Not specified</strong></div><div class="summary-line"><small>FINISH</small><strong id="summary-finish">Not sure — please suggest</strong></div><p id="enquiry-status">Complete the form and prepare your WhatsApp message.</p></div>
-            </div>
-          </section>
-        </div>
-        <p class="playground-note">These are sample previews, not final print-ready proofs. Our team will confirm artwork specifications and pricing before production.</p>
-      </div>
-    </section>
-
-    <section class="arcade-section" id="mini-arcade">
-      <div class="container">
-        <div class="arcade-heading">
-          <div><span class="section-kicker">A LITTLE BREAK FROM CREATING</span><h2>Make time to<br><span>play a little.</span></h2><p>Take a quick break in the JAK Mini Arcade. Five simple browser games, no downloads and no sign-in needed.</p></div>
-          <div class="arcade-stamp"><strong>JAK</strong><span>MINI<br>ARCADE</span><i>✳</i></div>
-        </div>
-        <div class="arcade-shell">
-          <div class="arcade-game-list" role="tablist" aria-label="Choose a mini game">
-            <button class="arcade-game-tab active" type="button" role="tab" aria-selected="true" aria-controls="game-panel-ttt" data-game="ttt"><span class="arcade-game-icon">✕</span><span><b>XO Challenge</b><small>Tic-Tac-Toe</small></span><em>01</em></button>
-            <button class="arcade-game-tab" id="arcade-tab-memory" type="button" role="tab" aria-selected="false" aria-controls="game-panel-memory" data-game="memory"><span class="arcade-game-icon">◈</span><span><b>Memory Match</b><small>Find the pairs</small></span><em>02</em></button>
-            <button class="arcade-game-tab" id="arcade-tab-reaction" type="button" role="tab" aria-selected="false" aria-controls="game-panel-reaction" data-game="reaction"><span class="arcade-game-icon">⚡</span><span><b>Reaction Test</b><small>How fast are you?</small></span><em>03</em></button>
-            <button class="arcade-game-tab" id="arcade-tab-guess" type="button" role="tab" aria-selected="false" aria-controls="game-panel-guess" data-game="guess"><span class="arcade-game-icon">?</span><span><b>Number Hunt</b><small>Guess 1 to 100</small></span><em>04</em></button>
-            <button class="arcade-game-tab" id="arcade-tab-snake" type="button" role="tab" aria-selected="false" aria-controls="game-panel-snake" data-game="snake"><span class="arcade-game-icon">↝</span><span><b>Snake Run</b><small>Eat & grow</small></span><em>05</em></button>
-          </div>
-          <div class="arcade-main">
-            <div class="arcade-topbar"><div><span class="arcade-live-dot"></span><span id="arcade-current-label">NOW PLAYING / XO CHALLENGE</span></div><div class="arcade-total-score">YOUR POINTS <strong id="arcade-total-score">0</strong></div></div>
-
-            <section class="game-panel active" id="game-panel-ttt" role="tabpanel" aria-labelledby="arcade-tab-ttt" aria-labelledby="" data-panel="ttt">
-              <div class="game-heading"><div><span class="game-kicker">GAME 01 / STRATEGY</span><h3>XO Challenge</h3><p>Play as X against the JAK computer. Can you beat it?</p></div><button class="game-reset" type="button" data-reset="ttt">↻ New game</button></div>
-              <div class="ttt-layout"><div class="ttt-board" id="ttt-board" aria-label="Tic-Tac-Toe board"><button data-cell="0" aria-label="Cell 1"></button><button data-cell="1" aria-label="Cell 2"></button><button data-cell="2" aria-label="Cell 3"></button><button data-cell="3" aria-label="Cell 4"></button><button data-cell="4" aria-label="Cell 5"></button><button data-cell="5" aria-label="Cell 6"></button><button data-cell="6" aria-label="Cell 7"></button><button data-cell="7" aria-label="Cell 8"></button><button data-cell="8" aria-label="Cell 9"></button></div><div class="game-side-info"><div class="game-status-box"><small>GAME STATUS</small><strong id="ttt-status">Your turn — X</strong></div><div class="mini-score-row"><span>You <b id="ttt-wins">0</b></span><span>Computer <b id="ttt-losses">0</b></span><span>Draw <b id="ttt-draws">0</b></span></div><p class="game-tip">You play as X and move first. Make three Xs in a row — across, down or diagonally — to win.</p></div></div>
-            </section>
-
-            <section class="game-panel" id="game-panel-memory" role="tabpanel" aria-labelledby="arcade-tab-memory" data-panel="memory" hidden>
-              <div class="game-heading"><div><span class="game-kicker">GAME 02 / FOCUS</span><h3>Memory Match</h3><p>Flip two cards at a time. Find all six matching pairs.</p></div><button class="game-reset" type="button" data-reset="memory">↻ Shuffle</button></div>
-              <div class="memory-info"><span>Moves <strong id="memory-moves">0</strong></span><span>Matched <strong id="memory-matched">0 / 6</strong></span><span>Best <strong id="memory-best">—</strong></span></div>
-              <div class="memory-board" id="memory-board" aria-label="Memory matching cards"></div>
-              <p class="game-feedback" id="memory-status" aria-live="polite">Find the matching pairs. Good luck!</p>
-            </section>
-
-            <section class="game-panel" id="game-panel-reaction" role="tabpanel" aria-labelledby="arcade-tab-reaction" data-panel="reaction" hidden>
-              <div class="game-heading"><div><span class="game-kicker">GAME 03 / SPEED</span><h3>Reaction Test</h3><p>Wait for the colour to change, then tap as fast as you can.</p></div><div class="reaction-best">BEST <strong id="reaction-best">—</strong></div></div>
-              <button class="reaction-pad idle" id="reaction-pad" type="button"><span id="reaction-main">Ready?</span><small id="reaction-sub">Press start and wait for green</small></button>
-              <div class="reaction-actions"><button class="game-primary" id="reaction-start" type="button">Start test ↗</button><span class="reaction-result" id="reaction-result" aria-live="polite">Your reaction time will appear here.</span></div>
-            </section>
-
-            <section class="game-panel" id="game-panel-guess" role="tabpanel" aria-labelledby="arcade-tab-guess" data-panel="guess" hidden>
-              <div class="game-heading"><div><span class="game-kicker">GAME 04 / NUMBER LOGIC</span><h3>Number Hunt</h3><p>There is a secret number between 1 and 100. Can you find it?</p></div><button class="game-reset" type="button" data-reset="guess">↻ New number</button></div>
-              <div class="guess-wrap"><div class="guess-number" id="guess-last-number">?</div><div class="guess-input-area"><label for="guess-input">Your guess</label><div class="guess-entry"><input id="guess-input" type="number" min="1" max="100" inputmode="numeric" placeholder="1 – 100"><button class="game-primary" id="guess-submit" type="button">Guess ↗</button></div><div class="guess-hint" id="guess-hint" aria-live="polite">Enter a number and take your first guess.</div><div class="guess-meta"><span>ATTEMPTS <strong id="guess-attempts">0 / 10</strong></span><span>POINTS <strong id="guess-points">—</strong></span></div></div></div>
-            </section>
-
-            <section class="game-panel" id="game-panel-snake" role="tabpanel" aria-labelledby="arcade-tab-snake" data-panel="snake" hidden>
-              <div class="game-heading"><div><span class="game-kicker">GAME 05 / ARCADE CLASSIC</span><h3>Snake Run</h3><p>Eat the dots, grow longer and avoid the walls and your tail.</p></div><div class="snake-score">SCORE <strong id="snake-score">0</strong></div></div>
-              <div class="snake-layout"><div class="snake-screen"><canvas id="snake-canvas" width="320" height="320" aria-label="Snake game play area"></canvas><div class="snake-overlay" id="snake-overlay"><strong>Ready to run?</strong><span>Press play to start</span></div></div><div class="snake-controls"><button class="game-primary" id="snake-start" type="button">Play Snake ↗</button><div class="dpad" aria-label="Snake direction controls"><button type="button" data-dir="up" aria-label="Move up">↑</button><div><button type="button" data-dir="left" aria-label="Move left">←</button><button type="button" data-dir="down" aria-label="Move down">↓</button><button type="button" data-dir="right" aria-label="Move right">→</button></div></div><p class="game-tip">Keyboard: arrow keys or WASD. On mobile, use the direction buttons.</p></div></div>
-            </section>
+            <div class="edit-line"><button id="edit-message" class="text-link" type="button">Edit details</button><span id="copy-status" role="status"></span></div>
           </div>
         </div>
-        <div class="arcade-footer-note"><span>✳ &nbsp; TAKE A QUICK BREAK.</span><span>ALL GAMES PLAY IN YOUR BROWSER · NO DOWNLOAD REQUIRED</span></div>
       </div>
-    </section>
-
-    <section class="process-section" id="about">
-      <div class="container process-layout"><div><span class="section-kicker">A SIMPLE WAY TO WORK</span><h2>From your idea<br>to the finished print.</h2><p>Share what you have in mind. We can help with the design, print options and finishing details.</p></div><div class="process-steps"><div><b>01</b><span><strong>Share your requirement</strong><small>Product, size and quantity</small></span></div><div><b>02</b><span><strong>Review the design</strong><small>Artwork and approval</small></span></div><div><b>03</b><span><strong>Print and finish</strong><small>Production and quality check</small></span></div><div><b>04</b><span><strong>Collect your order</strong><small>Pickup or delivery discussion</small></span></div></div></div>
     </section>
 
     <section class="customer-logos" id="customers" aria-labelledby="customers-title">
-      <div class="container">
+      <div class="wrap">
         <div class="customer-logos-header">
           <div>
             <h2 id="customers-title">Our Valued Clients</h2>
@@ -289,13 +209,28 @@
       </div>
     </section>
 
-    <section class="contact-section" id="contact"><div class="container contact-card"><div><span class="section-kicker">LET'S MAKE SOMETHING GOOD</span><h2>Your next idea<br>starts here.</h2><p>Need help with a design or a print order? Talk to JAK DESIGNS.</p><a class="button button-primary" href="https://wa.me/919486162549?text=Hello%20JAK%20DESIGNS%2C%20I%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener">Chat on WhatsApp ↗</a></div><div class="contact-details"><div><small>CALL / WHATSAPP</small><a href="tel:+919486162549">+91 94861 62549</a></div><div><small>VISIT OUR STUDIO</small><p>48/21 Devarpuram Road,<br>Thoothukudi - 628002,<br>Tamil Nadu, India</p><a class="map-link" href="https://www.google.com/maps/search/?api=1&query=48%2F21%20Devarpuram%20Road%2C%20Thoothukudi%20628002" target="_blank" rel="noopener">Get directions ↗</a></div></div></div></section>
+    <section id="contact" class="wrap section contact-section" aria-labelledby="contact-title">
+      <div class="section-heading"><p class="eyebrow section-label"><span>04</span> THE STUDIO</p><h2 id="contact-title">Made in Thoothukudi.</h2><p>Talk to us about artwork, print options or collecting your order.</p></div>
+      <div class="contact-grid">
+        <article class="contact-card"><div class="tool-icon"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></div><h3>Call the studio</h3><p>+91 94861 62549</p><a class="text-link" href="tel:+919486162549">Call now <svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></a></article>
+        <article class="contact-card"><div class="tool-icon"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg></div><h3>Visit us</h3><address>48/21 Devarpuram Road,<br>Thoothukudi 628002, Tamil Nadu</address><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=48%2F21%20Devarpuram%20Road%2C%20Thoothukudi%20628002" target="_blank" rel="noopener">Get directions <svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></a></article>
+        <article class="contact-card play-card"><div class="tool-icon"><svg class="icon" aria-hidden="true"><use href="#i-spark"/></svg></div><h3>Play Corner</h3><p>Take a creative break with animal colouring and the JAK Mini Arcade.</p><a class="text-link" href="play.html">Explore Play Corner <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></article>
+      </div>
+    </section>
   </main>
-
-  <footer><div class="container footer-main"><a class="brand" href="#home"><span class="brand-symbol">J<span>.</span></span><span class="brand-word">JAK DESIGNS<small>DESIGN · PRINT · CREATE</small></span></a><p>Creative printing and design studio · Thoothukudi</p><a href="#home" class="back-top">BACK TO TOP ↑</a></div><div class="container footer-bottom"><span>© <span id="year"></span> JAK DESIGNS. ALL RIGHTS RESERVED.</span><span>MADE WITH CREATIVITY IN THOOTHUKUDI</span></div></footer>
-  <a class="floating-wa" href="https://wa.me/919486162549?text=Hello%20JAK%20DESIGNS%2C%20I%20need%20a%20printing%20quote." target="_blank" rel="noopener" aria-label="Chat with JAK DESIGNS on WhatsApp">◉ <span>Let's Chat</span></a>
-  <script src="script.js" defer></script>
-  <script src="games.js" defer></script>
-  <script type="module" src="customer-logos.js"></script>
+  <footer><div class="wrap footer-inner"><a class="brand" href="#home" aria-label="JAK Designs home"><img src="jak-gold-wordmark.webp" width="432" height="201" alt=""><small>DESIGN · PRINT · CREATE</small></a><p>Creative printing and design studio · Thoothukudi</p><a class="text-link" href="#home">Back to top <svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></a></div></footer>
+  <dialog id="service-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-content">
+      <button class="icon-button dialog-close" aria-label="Close service details" type="button" autofocus><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+      <div id="dialog-art" class="dialog-art"></div>
+      <div class="dialog-body">
+        <p class="eyebrow section-label" id="dialog-category"></p>
+        <h2 id="dialog-title"></h2><p id="dialog-description"></p>
+        <p class="dialog-subtitle">Popular options</p><ul id="dialog-options"></ul>
+        <button type="button" id="dialog-quote" class="button button-lime">Use this service in my quote <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        <a id="dialog-gallery" class="text-link" target="_blank" rel="noopener" hidden>Open gallery poster <svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></a>
+      </div>
+    </div>
+  </dialog>
 </body>
 </html>
