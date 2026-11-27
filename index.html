@@ -18,6 +18,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Sora:wght@400;500;600;700;800&family=Noto+Sans+Tamil:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="customer-logos.css">
   <script type="application/ld+json">
   {
     "@context":"https://schema.org",
@@ -50,7 +51,7 @@
       </a>
       <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="mainNav"><span></span><span></span></button>
       <nav class="main-nav" id="mainNav" aria-label="Main navigation">
-        <a href="#home">Home</a><a href="#services">Services</a><a href="#playground">Create</a><a href="#mini-arcade">Mini Games</a><a href="#about">About</a><a href="#contact">Contact</a>
+        <a href="#home">Home</a><a href="#services">Services</a><a href="#playground">Create</a><a href="#mini-arcade">Mini Games</a><a href="#about">About</a><a href="#customers">Customers</a><a href="#contact">Contact</a>
         <a class="nav-cta" href="https://wa.me/919486162549?text=Hello%20JAK%20DESIGNS%2C%20I%20would%20like%20a%20quote." target="_blank" rel="noopener">Get a Quote <span>↗</span></a>
       </nav>
     </div>
@@ -265,6 +266,29 @@
       <div class="container process-layout"><div><span class="section-kicker">A SIMPLE WAY TO WORK</span><h2>From your idea<br>to the finished print.</h2><p>Share what you have in mind. We can help with the design, print options and finishing details.</p></div><div class="process-steps"><div><b>01</b><span><strong>Share your requirement</strong><small>Product, size and quantity</small></span></div><div><b>02</b><span><strong>Review the design</strong><small>Artwork and approval</small></span></div><div><b>03</b><span><strong>Print and finish</strong><small>Production and quality check</small></span></div><div><b>04</b><span><strong>Collect your order</strong><small>Pickup or delivery discussion</small></span></div></div></div>
     </section>
 
+    <section class="customer-logos" id="customers" aria-labelledby="customers-title">
+      <div class="container">
+        <div class="customer-logos-header">
+          <div>
+            <h2 id="customers-title">Our Valued Clients</h2>
+            <p class="customer-logo-note" data-logo-note hidden></p>
+          </div>
+          <button class="customer-motion" type="button" aria-controls="customer-logo-strip" data-logo-motion hidden>
+            <span class="customer-motion-icon" aria-hidden="true"></span>
+            <span data-logo-motion-label></span>
+          </button>
+        </div>
+        <div class="customer-logo-viewport" id="customer-logo-strip" role="region" aria-label="Scrollable customer logos" aria-describedby="customer-logo-help" tabindex="0" hidden>
+          <div class="customer-logo-track">
+            <ul class="customer-logo-list" role="list" data-logo-list></ul>
+            <ul class="customer-logo-list" aria-hidden="true" data-logo-copy></ul>
+          </div>
+        </div>
+        <p class="customer-logo-help" id="customer-logo-help" hidden>Swipe or use the arrow keys to browse.</p>
+        <noscript><p>Enable JavaScript to browse the customer logo showcase.</p></noscript>
+      </div>
+    </section>
+
     <section class="contact-section" id="contact"><div class="container contact-card"><div><span class="section-kicker">LET'S MAKE SOMETHING GOOD</span><h2>Your next idea<br>starts here.</h2><p>Need help with a design or a print order? Talk to JAK DESIGNS.</p><a class="button button-primary" href="https://wa.me/919486162549?text=Hello%20JAK%20DESIGNS%2C%20I%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener">Chat on WhatsApp ↗</a></div><div class="contact-details"><div><small>CALL / WHATSAPP</small><a href="tel:+919486162549">+91 94861 62549</a></div><div><small>VISIT OUR STUDIO</small><p>48/21 Devarpuram Road,<br>Thoothukudi - 628002,<br>Tamil Nadu, India</p><a class="map-link" href="https://www.google.com/maps/search/?api=1&query=48%2F21%20Devarpuram%20Road%2C%20Thoothukudi%20628002" target="_blank" rel="noopener">Get directions ↗</a></div></div></div></section>
   </main>
 
@@ -272,5 +296,6 @@
   <a class="floating-wa" href="https://wa.me/919486162549?text=Hello%20JAK%20DESIGNS%2C%20I%20need%20a%20printing%20quote." target="_blank" rel="noopener" aria-label="Chat with JAK DESIGNS on WhatsApp">◉ <span>Let's Chat</span></a>
   <script src="script.js" defer></script>
   <script src="games.js" defer></script>
+  <script type="module" src="customer-logos.js"></script>
 </body>
 </html>
