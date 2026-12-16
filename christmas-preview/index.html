@@ -351,6 +351,37 @@ footer .brand img{background:transparent!important}
 89%{opacity:1;transform:translate(var(--tx),calc(var(--ty) - 5px)) rotate(var(--rotate)) scale(1)}
 100%{opacity:1;transform:translate(var(--tx),var(--ty)) rotate(var(--rotate)) scale(1)}
 }
+/* V20: straight, balanced product landing; keep calendar fully in frame */
+.print-stage .print-sheet{transform-origin:center center!important}
+@media(min-width:801px){
+.print-stage .sample-business{--tx:-315px!important;--ty:132px!important;--rotate:0deg!important}
+.print-stage .sample-invite{--tx:-103px!important;--ty:105px!important;--rotate:0deg!important}
+.print-stage .sample-calendar{--tx:108px!important;--ty:105px!important;--rotate:0deg!important}
+.print-stage .sample-sticker{--tx:310px!important;--ty:125px!important;--rotate:0deg!important}
+}
+@media(max-width:800px){
+.print-stage{height:715px!important}
+.print-stage .print-machine{top:17%!important}
+.print-stage .print-sheet{top:24%!important}
+.print-stage .sample-business{--tx:-77px!important;--ty:105px!important;--rotate:0deg!important}
+.print-stage .sample-invite{--tx:77px!important;--ty:92px!important;--rotate:0deg!important}
+.print-stage .sample-calendar{--tx:-77px!important;--ty:308px!important;--rotate:0deg!important}
+.print-stage .sample-sticker{--tx:77px!important;--ty:315px!important;--rotate:0deg!important}
+.print-stage-caption{bottom:14px!important}
+}
+@media(max-width:360px){
+.print-stage .sample-business,.print-stage .sample-calendar{--tx:-69px!important}
+.print-stage .sample-invite,.print-stage .sample-sticker{--tx:69px!important}
+}
+@keyframes printDropV14{
+0%{opacity:0;transform:translate(0,-40px) scale(.45,.05)}
+12%{opacity:1;transform:translate(0,-8px) scale(.6,.22)}
+34%{opacity:1;transform:translate(0,55px) scale(.85,.8)}
+55%{opacity:1;transform:translate(0,110px) scale(1)}
+77%{opacity:1;transform:translate(var(--tx),calc(var(--ty) + 7px)) rotate(0deg) scale(1)}
+90%{opacity:1;transform:translate(var(--tx),calc(var(--ty) - 3px)) rotate(0deg) scale(1)}
+100%{opacity:1;transform:translate(var(--tx),var(--ty)) rotate(0deg) scale(1)}
+}
 </style></head>
 <body id="home"><div class="preview-topbar"><span id="preview-brand">JAK DESIGNS · CREATIVE PRINT STUDIO</span><button id="preview-language" type="button" aria-label="Change language">தமிழ்</button></div>
   <svg class="symbol-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
