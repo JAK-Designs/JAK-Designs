@@ -71,7 +71,48 @@ body{background:#fffaf1!important;color:#153f36}
 .preview-contact-title{text-align:center;margin:45px 0 20px;font-family:Georgia,serif}
 @media(max-width:760px){.preview-festive{padding:0 12px;margin-top:12px}.preview-video-wrap{min-height:0;border-radius:20px 20px 0 0}.preview-video-wrap video{height:auto;aspect-ratio:9/12;object-fit:cover}.preview-banner{display:block;text-align:center;padding:25px 15px}.preview-banner a{display:inline-block;margin-top:17px}.preview-contact-grid{grid-template-columns:repeat(2,minmax(0,1fr));padding:0 13px;gap:10px}.preview-contact-grid a{min-height:130px}.preview-topbar{font-size:11px}}
 @media(prefers-reduced-motion:reduce){.preview-video-wrap .snowflake{animation:none}}
-</style></head>
+/* V9: distinctly new midnight editorial studio concept */
+:root{--ink:#101b36;--paper:#f5f0e8;--sun:#ffcb67;--coral:#ff765e}
+body{background:var(--paper)!important;color:var(--ink)!important}
+.preview-topbar{background:#ffcb67;color:#101b36;font-weight:800;letter-spacing:.07em}
+.preview-topbar button{background:#101b36;color:#fff;border:1px solid #101b36}
+.site-header{background:#101b36!important;color:#fff!important;box-shadow:none!important;border:0!important}
+.site-header nav a,.site-header .brand small{color:#fff!important}
+.site-header .brand img{filter:brightness(1.3)}
+.site-header .header-quote{background:#ffcb67!important;color:#101b36!important;border-color:#ffcb67!important}
+.preview-festive{max-width:none;padding:0;margin:0;background:#101b36}
+.preview-concept{max-width:1400px;margin:auto;padding:65px 5% 45px;display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:end;color:#fff}
+.preview-concept .eyeline{font-size:13px;font-weight:800;letter-spacing:.2em;color:#ffcb67;margin-bottom:20px}
+.preview-concept h1{font-family:Georgia,serif;font-size:clamp(58px,8.3vw,132px);line-height:.89;letter-spacing:-.07em;margin:0;color:#fff}
+.preview-concept h1 em{font-style:normal;color:#ffcb67}
+.preview-concept .intro{font-size:clamp(17px,2vw,25px);line-height:1.55;color:#d6dded;max-width:440px}
+.preview-concept .intro b{color:#fff}
+.preview-concept .number{font-family:Georgia,serif;color:#ff765e;font-size:70px;line-height:1}
+.preview-concept .intro-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.preview-concept .intro-links a{padding:13px 18px;background:#ffcb67;color:#101b36;border-radius:4px;font-weight:800;text-decoration:none}
+.preview-concept .intro-links a+ a{background:transparent;color:#fff;border:1px solid #fff7}
+.preview-video-wrap{max-width:1400px;margin:0 auto;min-height:0;border-radius:0;box-shadow:none;border:12px solid #101b36;border-top:0}
+.preview-video-wrap video{height:clamp(350px,47vw,630px);object-fit:cover}
+.preview-banner{max-width:1376px;margin:0 auto;border-radius:0;background:#ff765e;color:#101b36;padding:23px 5%}
+.preview-banner h2{color:#101b36;font-weight:800}
+.preview-banner p{color:#101b36;opacity:1}
+.preview-banner a{background:#101b36;color:#fff;border-radius:5px}
+main>.hero{margin-top:0}
+.service-card,.tool-card,.contact-card,.quote-card{border-radius:6px!important;box-shadow:7px 7px 0 #101b3612!important}
+.button-lime,.button-dark{background:#101b36!important;color:#fff!important;border-color:#101b36!important}
+.preview-contact-title{font-size:clamp(28px,4vw,48px);color:#101b36}
+.preview-contact-grid a{border-radius:7px;border:2px solid #101b36;box-shadow:5px 5px 0 #101b36!important;background:#fffdf8;color:#101b36}
+.preview-contact-grid .symbol{color:#ff765e;font-size:33px}
+@media(max-width:760px){
+.preview-concept{padding:35px 20px 25px;display:block}
+.preview-concept h1{font-size:clamp(58px,14vw,92px)}
+.preview-concept .intro{font-size:16px;margin:23px 0 0}
+.preview-concept .number{font-size:44px;margin:12px 0}
+.preview-video-wrap{border-width:7px;border-top:0;border-radius:0}
+.preview-video-wrap video{height:auto;aspect-ratio:9/11}
+.preview-banner{border-radius:0;padding:23px 17px}
+.preview-contact-grid a{box-shadow:3px 3px 0 #101b36!important}
+}</style></head>
 <body id="home"><div class="preview-topbar"><span id="preview-brand">JAK DESIGNS · CHRISTMAS PREVIEW</span><button id="preview-language" type="button" aria-label="Change language">தமிழ்</button></div>
   <svg class="symbol-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
     <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
@@ -107,7 +148,7 @@ body{background:#fffaf1!important;color:#153f36}
       </div>
     </div>
   </header>
-  <main id="main"><section class="preview-festive" aria-label="Christmas showcase"><div class="preview-video-wrap"><video id="preview-santa" autoplay muted loop playsinline webkit-playsinline preload="metadata"><source src="/christmas-preview/santa-background.mp4" type="video/mp4"></video><div class="snow-layer" id="preview-snow"></div></div><div class="preview-banner"><div><p id="preview-kicker">✦ CHRISTMAS COLLECTION ✦</p><h2 id="preview-title">A season of beautiful prints</h2><p id="preview-subtitle">Your trusted creative printing studio in Thoothukudi</p></div><a href="#services" id="preview-cta">Explore Services</a></div></section>
+  <main id="main"><section class="preview-festive" aria-label="Christmas showcase"><div class="preview-concept"><div><p class="eyeline" id="preview-eyeline">JAK DESIGNS / THE CREATIVE PRINT HOUSE</p><h1 id="preview-bigtitle">PRINT.<br><em>CREATE.</em><br>CELEBRATE.</h1></div><div><div class="number">✳ 24+</div><p class="intro" id="preview-intro">From your <b>first idea</b> to the <b>final print</b>. All your design and printing needs, in one creative place.</p><div class="intro-links"><a href="#services" id="preview-services-link">Our Services</a><a href="#quote" id="preview-quote-link">Get a Quote</a></div></div></div><div class="preview-video-wrap"><video id="preview-santa" autoplay muted loop playsinline webkit-playsinline preload="metadata"><source src="/christmas-preview/santa-background.mp4" type="video/mp4"></video><div class="snow-layer" id="preview-snow"></div></div><div class="preview-banner"><div><p id="preview-kicker">✦ CHRISTMAS COLLECTION ✦</p><h2 id="preview-title">A season of beautiful prints</h2><p id="preview-subtitle">Your trusted creative printing studio in Thoothukudi</p></div><a href="#services" id="preview-cta">Explore Services</a></div></section>
     <section class="hero wrap" aria-labelledby="hero-title">
       <div class="hero-copy">
         <p class="eyebrow location"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg> THOOTHUKUDI, TAMIL NADU</p>
@@ -267,6 +308,6 @@ body{background:#fffaf1!important;color:#153f36}
     </div>
   </dialog>
 <script>
-(()=>{const $=id=>document.getElementById(id);let tamil=false;const values={en:{brand:"JAK DESIGNS · CHRISTMAS PREVIEW",kicker:"✦ CHRISTMAS COLLECTION ✦",title:"A season of beautiful prints",subtitle:"Your trusted creative printing studio in Thoothukudi",cta:"Explore Services",heading:"Connect with JAK DESIGNS",website:"Website",addressLabel:"Address",address:"48/21, Devarpuram Road, Thoothukudi – 628002",call:"Call"},ta:{brand:"ஜேக் டிசைன்ஸ் · கிறிஸ்துமஸ் முன்னோட்டம்",kicker:"✦ கிறிஸ்துமஸ் சிறப்புத் தொகுப்பு ✦",title:"அழகான அச்சுப்பணிகளின் திருவிழா",subtitle:"தூத்துக்குடியில் உங்கள் நம்பிக்கைக்குரிய வடிவமைப்பு மற்றும் அச்சகம்",cta:"சேவைகளைப் பார்க்க",heading:"ஜேக் டிசைன்ஸ் – தொடர்புக்கு",website:"இணையதளம்",addressLabel:"முகவரி",address:"48/21, தேவர்புரம் சாலை, தூத்துக்குடி – 628002",call:"அழைக்க"}};const bindings={brand:"preview-brand",kicker:"preview-kicker",title:"preview-title",subtitle:"preview-subtitle",cta:"preview-cta",heading:"preview-contact-heading",website:"preview-website-label",addressLabel:"preview-address-label",address:"preview-address",call:"preview-call-label"};function render(){const v=values[tamil?"ta":"en"];for(const [key,id] of Object.entries(bindings))$(id).textContent=v[key];$("preview-language").textContent=tamil?"English":"தமிழ்";document.documentElement.lang=tamil?"ta":"en"}$("preview-language").addEventListener("click",()=>{tamil=!tamil;render()});render();const snow=$("preview-snow");for(let i=0;i<27;i++){const flake=document.createElement("span");flake.className="snowflake";flake.textContent=i%4?"❄":"✧";flake.style.setProperty("--x",((i*37+11)%100)+"%");flake.style.setProperty("--size",(11+i%4*4)+"px");flake.style.setProperty("--duration",(8+i%8)+"s");flake.style.setProperty("--delay",(-i*1.5)+"s");snow.append(flake)}const video=$("preview-santa");video.muted=true;const start=()=>video.play().catch(()=>{});start();document.addEventListener("visibilitychange",()=>{if(!document.hidden)start()});document.addEventListener("pointerdown",start,{once:true})})();
+(()=>{const $=id=>document.getElementById(id);let tamil=false;const values={en:{eyeline:"JAK DESIGNS / THE CREATIVE PRINT HOUSE",bigtitle:"PRINT.\\nCREATE.\\nCELEBRATE.",intro:"From your first idea to the final print. All your design and printing needs, in one creative place.",servicesLink:"Our Services",quoteLink:"Get a Quote",brand:"JAK DESIGNS · CHRISTMAS PREVIEW",kicker:"✦ CHRISTMAS COLLECTION ✦",title:"A season of beautiful prints",subtitle:"Your trusted creative printing studio in Thoothukudi",cta:"Explore Services",heading:"Connect with JAK DESIGNS",website:"Website",addressLabel:"Address",address:"48/21, Devarpuram Road, Thoothukudi – 628002",call:"Call"},ta:{eyeline:"ஜேக் டிசைன்ஸ் / கிரியேட்டிவ் பிரிண்ட் ஸ்டுடியோ",bigtitle:"வடிவமைப்பு.\\nஅச்சுப்பணி.\\nகொண்டாட்டம்.",intro:"உங்கள் எண்ணத்திலிருந்து அழகான அச்சுப்பணி வரை. வடிவமைப்பும் அச்சிடுதலும் ஒரே இடத்தில்.",servicesLink:"எங்கள் சேவைகள்",quoteLink:"விலை விவரம்",brand:"ஜேக் டிசைன்ஸ் · கிறிஸ்துமஸ் முன்னோட்டம்",kicker:"✦ கிறிஸ்துமஸ் சிறப்புத் தொகுப்பு ✦",title:"அழகான அச்சுப்பணிகளின் திருவிழா",subtitle:"தூத்துக்குடியில் உங்கள் நம்பிக்கைக்குரிய வடிவமைப்பு மற்றும் அச்சகம்",cta:"சேவைகளைப் பார்க்க",heading:"ஜேக் டிசைன்ஸ் – தொடர்புக்கு",website:"இணையதளம்",addressLabel:"முகவரி",address:"48/21, தேவர்புரம் சாலை, தூத்துக்குடி – 628002",call:"அழைக்க"}};const bindings={eyeline:"preview-eyeline",bigtitle:"preview-bigtitle",intro:"preview-intro",servicesLink:"preview-services-link",quoteLink:"preview-quote-link",brand:"preview-brand",kicker:"preview-kicker",title:"preview-title",subtitle:"preview-subtitle",cta:"preview-cta",heading:"preview-contact-heading",website:"preview-website-label",addressLabel:"preview-address-label",address:"preview-address",call:"preview-call-label"};function render(){const v=values[tamil?"ta":"en"];for(const [key,id] of Object.entries(bindings))$(id).textContent=v[key];$("preview-bigtitle").innerHTML=tamil?"வடிவமைப்பு.<br><em>அச்சுப்பணி.</em><br>கொண்டாட்டம்.":"PRINT.<br><em>CREATE.</em><br>CELEBRATE.";$("preview-language").textContent=tamil?"English":"தமிழ்";document.documentElement.lang=tamil?"ta":"en"}$("preview-language").addEventListener("click",()=>{tamil=!tamil;render()});render();const snow=$("preview-snow");for(let i=0;i<27;i++){const flake=document.createElement("span");flake.className="snowflake";flake.textContent=i%4?"❄":"✧";flake.style.setProperty("--x",((i*37+11)%100)+"%");flake.style.setProperty("--size",(11+i%4*4)+"px");flake.style.setProperty("--duration",(8+i%8)+"s");flake.style.setProperty("--delay",(-i*1.5)+"s");snow.append(flake)}const video=$("preview-santa");video.muted=true;const start=()=>video.play().catch(()=>{});start();document.addEventListener("visibilitychange",()=>{if(!document.hidden)start()});document.addEventListener("pointerdown",start,{once:true})})();
 </script></body>
 </html>
