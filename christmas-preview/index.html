@@ -399,6 +399,41 @@ footer .brand img{background:transparent!important}
 #print-modal-content .sample-calendar .cal-top{height:43px!important}
 #print-modal-content .sample-calendar .cal-month{font-size:17px!important;margin:10px 0 6px!important}
 #print-modal-content .sample-sticker .sticker-label strong{font-size:15px!important}
+/* V22: definitive mobile layout and upright one-way animation.
+   These rules intentionally override legacy V12-V21 layout rules. */
+.print-stage .print-sheet{left:50%!important;top:170px!important;transform-origin:center center!important;--rotate:0deg!important}
+.print-stage .print-sheet.printed{animation:none!important;transform:translate(var(--tx),var(--ty)) rotate(0deg) scale(1)!important;opacity:1!important;visibility:visible!important}
+.print-stage .print-sheet.printing{animation:jakStraightDrop 2.5s cubic-bezier(.22,.7,.22,1) both!important;visibility:visible!important}
+@keyframes jakStraightDrop{
+0%{opacity:0;transform:translate(0,-45px) scale(.45,.08)}
+18%{opacity:1;transform:translate(0,10px) scale(.72,.48)}
+48%{opacity:1;transform:translate(0,65px) scale(1)}
+82%{opacity:1;transform:translate(var(--tx),calc(var(--ty) + 6px)) scale(1)}
+100%{opacity:1;transform:translate(var(--tx),var(--ty)) scale(1)}
+}
+@media(min-width:801px){
+.print-stage{height:550px!important}
+.print-stage .print-sheet{top:220px!important}
+.print-stage .sample-business{--tx:-315px!important;--ty:95px!important}
+.print-stage .sample-invite{--tx:-103px!important;--ty:70px!important}
+.print-stage .sample-calendar{--tx:108px!important;--ty:72px!important}
+.print-stage .sample-sticker{--tx:310px!important;--ty:90px!important}
+}
+@media(max-width:800px){
+.print-stage{height:670px!important}
+.print-stage .print-machine{top:100px!important}
+.print-stage .print-sheet{top:180px!important}
+.print-stage .sample-business{--tx:-77px!important;--ty:72px!important}
+.print-stage .sample-invite{--tx:77px!important;--ty:55px!important}
+.print-stage .sample-calendar{--tx:-77px!important;--ty:278px!important}
+.print-stage .sample-sticker{--tx:77px!important;--ty:288px!important}
+.print-stage-caption{bottom:14px!important}
+}
+@media(max-width:360px){
+.print-stage .sample-business,.print-stage .sample-calendar{--tx:-69px!important}
+.print-stage .sample-invite,.print-stage .sample-sticker{--tx:69px!important}
+}
+@media(prefers-reduced-motion:reduce){.print-stage .print-sheet.printing{animation:none!important;opacity:1!important;transform:translate(var(--tx),var(--ty)) scale(1)!important}}
 </style></head>
 <body id="home"><div class="preview-topbar"><span id="preview-brand">JAK DESIGNS · CREATIVE PRINT STUDIO</span><button id="preview-language" type="button" aria-label="Change language">தமிழ்</button></div>
   <svg class="symbol-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
