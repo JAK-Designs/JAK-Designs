@@ -213,6 +213,21 @@ body{background:#ede7dc!important;color:#344b65!important}
 .print-stage .print-sheet.sheet-modal-copy{opacity:1}
 @media(max-width:800px){.print-action-bar{justify-content:flex-start}.print-action-bar .print-replay{font-size:12px;padding:10px 12px}}
 @media(prefers-reduced-motion:reduce){.print-stage .print-sheet.printing{animation:none!important;transform:translate(var(--tx),var(--ty)) rotate(var(--rotate))}}
+/* V14: one-way print-feed, gravity drop and landing */
+.print-stage .print-machine{z-index:30}
+.print-stage .print-sheet{z-index:12;visibility:hidden;opacity:0;transform:translate(0,-28px) scale(.45);transform-origin:center top}
+.print-stage .print-sheet.printing{visibility:visible;opacity:1;animation:printDropV14 2.5s linear both!important}
+.print-stage .print-sheet.printed{visibility:visible;opacity:1;animation:none!important;transform:translate(var(--tx),var(--ty)) rotate(var(--rotate)) scale(1)}
+@keyframes printDropV14{
+0%{opacity:0;transform:translate(0,-50px) scale(.45,.08)}
+12%{opacity:1;transform:translate(0,0) scale(.58,.25)}
+35%{opacity:1;transform:translate(0,58px) scale(.78,.8)}
+56%{opacity:1;transform:translate(0,148px) rotate(0deg) scale(1)}
+76%{opacity:1;transform:translate(var(--tx),calc(var(--ty) + 24px)) rotate(calc(var(--rotate) + 4deg)) scale(1)}
+89%{opacity:1;transform:translate(var(--tx),calc(var(--ty) - 9px)) rotate(calc(var(--rotate) - 2deg)) scale(1)}
+100%{opacity:1;transform:translate(var(--tx),var(--ty)) rotate(var(--rotate)) scale(1)}
+}
+@media(prefers-reduced-motion:reduce){.print-stage .print-sheet.printing{animation:none!important;transform:translate(var(--tx),var(--ty)) rotate(var(--rotate)) scale(1)}}
 </style></head>
 <body id="home"><div class="preview-topbar"><span id="preview-brand">JAK DESIGNS · NEW YEAR STUDIO</span><button id="preview-language" type="button" aria-label="Change language">தமிழ்</button></div>
   <svg class="symbol-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -411,13 +426,13 @@ body{background:#ede7dc!important;color:#344b65!important}
 <script>
 (()=>{const $=id=>document.getElementById(id);let tamil=false;const values={en:{eyeline:"JAK DESIGNS / THE CREATIVE PRINT HOUSE",bigtitle:"DESIGN.\\nPRINT.\\nCELEBRATE.",intro:"From your first idea to the final print. All your design and printing needs, in one creative place.",servicesLink:"Our Services",quoteLink:"Get a Quote",brand:"JAK DESIGNS · CHRISTMAS PREVIEW",kicker:"✦ CHRISTMAS COLLECTION ✦",title:"A season of beautiful prints",subtitle:"Your trusted creative printing studio in Thoothukudi",cta:"Explore Services",heading:"Connect with JAK DESIGNS",website:"Website",addressLabel:"Address",address:"48/21, Devarpuram Road, Thoothukudi – 628002",call:"Call"},ta:{eyeline:"ஜேக் டிசைன்ஸ் / புத்தாண்டு கிரியேட்டிவ் ஸ்டுடியோ",bigtitle:"வடிவமைப்பு.\\nஅச்சுப்பணி.\\nகொண்டாட்டம்.",intro:"உங்கள் எண்ணத்திலிருந்து அழகான அச்சுப்பணி வரை. வடிவமைப்பும் அச்சிடுதலும் ஒரே இடத்தில்.",servicesLink:"எங்கள் சேவைகள்",quoteLink:"விலை விவரம்",brand:"ஜேக் டிசைன்ஸ் · புத்தாண்டு ஸ்டுடியோ",kicker:"✦ புத்தாண்டு · புதிய சிந்தனைகள் ✦",title:"புதிய தொடக்கம். அழகான அச்சுப்பணிகள்.",subtitle:"தூத்துக்குடியில் உங்கள் நம்பிக்கைக்குரிய வடிவமைப்பு மற்றும் அச்சகம்",cta:"சேவைகளைப் பார்க்க",heading:"ஜேக் டிசைன்ஸ் – தொடர்புக்கு",website:"இணையதளம்",addressLabel:"முகவரி",address:"48/21, தேவர்புரம் சாலை, தூத்துக்குடி – 628002",call:"அழைக்க"}};const bindings={eyeline:"preview-eyeline",bigtitle:"preview-bigtitle",intro:"preview-intro",servicesLink:"preview-services-link",quoteLink:"preview-quote-link",brand:"preview-brand",kicker:"preview-kicker",title:"preview-title",subtitle:"preview-subtitle",cta:"preview-cta",heading:"preview-contact-heading",website:"preview-website-label",addressLabel:"preview-address-label",address:"preview-address",call:"preview-call-label"};function render(){const v=values[tamil?"ta":"en"];for(const [key,id] of Object.entries(bindings))$(id).textContent=v[key];$("preview-bigtitle").innerHTML=tamil?"வடிவமைப்பு.<br><em>அச்சுப்பணி.</em><br>கொண்டாட்டம்.":"PRINT.<br><em>CREATE.</em><br>CELEBRATE.";$("preview-language").textContent=tamil?"English":"தமிழ்";document.documentElement.lang=tamil?"ta":"en"}$("preview-language").addEventListener("click",()=>{tamil=!tamil;render()});render();const snow=$("preview-snow");for(let i=0;i<27;i++){const flake=document.createElement("span");flake.className="snowflake";flake.textContent=i%4?"❄":"✧";flake.style.setProperty("--x",((i*37+11)%100)+"%");flake.style.setProperty("--size",(11+i%4*4)+"px");flake.style.setProperty("--duration",(8+i%8)+"s");flake.style.setProperty("--delay",(-i*1.5)+"s");snow.append(flake)}const video=$("preview-santa");video.muted=true;const start=()=>video.play().catch(()=>{});start();document.addEventListener("visibilitychange",()=>{if(!document.hidden)start()});document.addEventListener("pointerdown",start,{once:true})})();
 </script><script>
-(()=>{const stage=document.getElementById("print-stage"),cards=[...stage.querySelectorAll(".print-sheet")],modal=document.getElementById("print-modal"),content=document.getElementById("print-modal-content");let pending=[],count=0;const reduced=matchMedia("(prefers-reduced-motion: reduce)").matches;
-function stop(){pending.forEach(clearTimeout);pending=[]}
-function show(i){const c=cards[i];if(!c||c.classList.contains("printed")||c.classList.contains("printing"))return;c.classList.add("printing");pending.push(setTimeout(()=>{c.classList.remove("printing");c.classList.add("printed")},reduced?0:2150));count=Math.max(count,i+1)}
+(()=>{const stage=document.getElementById("print-stage"),cards=[...stage.querySelectorAll(".print-sheet")],modal=document.getElementById("print-modal"),content=document.getElementById("print-modal-content");let pending=[],count=0,completion=[];const reduced=matchMedia("(prefers-reduced-motion: reduce)").matches;
+function stop(){pending.forEach(clearTimeout);completion.forEach(clearTimeout);pending=[];completion=[]}
+function show(i){const c=cards[i];if(!c||c.classList.contains("printed")||c.classList.contains("printing"))return;c.classList.add("printing");completion.push(setTimeout(()=>{c.classList.remove("printing");c.classList.add("printed")},reduced?0:2500));count=Math.max(count,i+1)}
 function reset(){stop();count=0;cards.forEach(c=>c.classList.remove("printing","printed"))}
-function play(){reset();cards.forEach((c,i)=>pending.push(setTimeout(()=>show(i),reduced?i*100:i*2350+400)))}
+function play(){reset();cards.forEach((c,i)=>pending.push(setTimeout(()=>show(i),reduced?i*100:i*2900+450)))}
 document.getElementById("print-replay").addEventListener("click",play);
-document.getElementById("print-next").addEventListener("click",()=>{stop();if(count>=cards.length){reset()}show(count)});
+document.getElementById("print-next").addEventListener("click",()=>{pending.forEach(clearTimeout);pending=[];if(count>=cards.length){reset()}show(count)});
 document.getElementById("print-all").addEventListener("click",()=>{stop();cards.forEach(c=>{c.classList.remove("printing");c.classList.add("printed")});count=cards.length});
 cards.forEach(card=>{function open(){const copy=card.cloneNode(true);copy.classList.remove("printing");copy.classList.add("printed");copy.removeAttribute("tabindex");copy.removeAttribute("role");content.replaceChildren(copy);modal.showModal()}card.addEventListener("click",open);card.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();open()}})});
 document.getElementById("print-modal-close").addEventListener("click",()=>modal.close());document.getElementById("print-modal-quote").addEventListener("click",()=>modal.close());play()})();
