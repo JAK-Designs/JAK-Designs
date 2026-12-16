@@ -228,6 +228,23 @@ body{background:#ede7dc!important;color:#344b65!important}
 100%{opacity:1;transform:translate(var(--tx),var(--ty)) rotate(var(--rotate)) scale(1)}
 }
 @media(prefers-reduced-motion:reduce){.print-stage .print-sheet.printing{animation:none!important;transform:translate(var(--tx),var(--ty)) rotate(var(--rotate)) scale(1)}}
+/* V15: remove green strip behind branding; prevent mobile card clipping */
+.preview-topbar{background:#ede7dc!important;color:#344b65!important;border-bottom:1px solid #d8d9d2!important}
+.preview-topbar button{background:#344b65!important;color:#fff!important;border-color:#344b65!important}
+.site-header{background:#344b65!important}
+.site-header .brand{background:transparent!important;box-shadow:none!important}
+.site-header .brand img{background:transparent!important;object-fit:contain}
+@media(max-width:800px){
+.print-stage{height:735px!important;overflow:hidden}
+.print-machine{top:19%!important}
+.print-sheet{top:27%!important}
+.sheet-one{--tx:-73px!important;--ty:75px!important;--rotate:-7deg!important}
+.sheet-two{--tx:73px!important;--ty:75px!important;--rotate:7deg!important}
+.sheet-three{--tx:-73px!important;--ty:285px!important;--rotate:-5deg!important}
+.sheet-four{--tx:73px!important;--ty:285px!important;--rotate:5deg!important}
+.print-stage-caption{bottom:20px!important}
+}
+@media(max-width:360px){.print-stage{height:730px!important}.print-sheet{width:116px!important;height:158px!important;margin-left:-58px!important}.sheet-one,.sheet-three{--tx:-66px!important}.sheet-two,.sheet-four{--tx:66px!important}}
 </style></head>
 <body id="home"><div class="preview-topbar"><span id="preview-brand">JAK DESIGNS · NEW YEAR STUDIO</span><button id="preview-language" type="button" aria-label="Change language">தமிழ்</button></div>
   <svg class="symbol-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
