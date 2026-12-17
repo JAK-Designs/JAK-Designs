@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="canonical" href="https://jakdesigns.in/play.html">
-  <meta name="theme-color" content="#f8f7f0">
+  <meta name="theme-color" content="#344b65">
   <meta name="description" content="Colour animals and birds, try five print tools, or play the JAK Mini Arcade.">
   <title>Play Corner | JAK Designs</title>
   <link rel="icon" href="jak-mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="play.css">
-  <script src="script.js" defer></script>
-  <script src="games.js" defer></script>
+  <link rel="stylesheet" href="play.css?v=26-muted">
+  <script src="script.js?v=26-muted" defer></script>
+  <script src="games.js?v=26-muted" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -60,10 +60,10 @@
                 <span class="wheel-caption">COLOUR WHEEL</span>
               </div>
               <div class="colour-adjust">
-                <label for="animal-colour-lightness">SHADE <strong id="animal-colour-hex">#D8ED77</strong></label>
+                <label for="animal-colour-lightness">SHADE <strong id="animal-colour-hex">#D9C5A4</strong></label>
                 <input id="animal-colour-lightness" type="range" min="25" max="85" value="65" aria-label="Adjust colour brightness">
                 <label class="custom-colour-label" for="animal-custom-colour">CUSTOM COLOUR</label>
-                <input id="animal-custom-colour" type="color" value="#d8ed77" aria-label="Choose any custom colour">
+                <input id="animal-custom-colour" type="color" value="#d9c5a4" aria-label="Choose any custom colour">
               </div>
               <div class="colour-actions">
                 <button type="button" id="animal-colour-undo" title="Undo last colour">↶ Undo</button>
@@ -97,7 +97,7 @@
                 <label for="card-phone">Phone</label><input id="card-phone" maxlength="22" value="+91 00000 00000" placeholder="Phone number">
                 <label for="card-extra">Email / website</label><input id="card-extra" maxlength="38" value="hello@example.com" placeholder="Email or website">
                 <span class="field-label">COLOUR PALETTE</span>
-                <div class="swatches" id="card-swatches"><button class="swatch selected" data-bg="#173f35" data-accent="#d8ed77" aria-label="Deep teal and lime"></button><button class="swatch" data-bg="#1f4d43" data-accent="#e9c58a" aria-label="Forest and gold"></button><button class="swatch" data-bg="#244b99" data-accent="#f4ca65" aria-label="Blue and yellow"></button><button class="swatch" data-bg="#9a4939" data-accent="#f7dfbd" aria-label="Terracotta and cream"></button></div>
+                <div class="swatches" id="card-swatches"><button class="swatch selected" data-bg="#344b65" data-accent="#d9c5a4" aria-label="Slate navy and sand"></button><button class="swatch" data-bg="#536b5d" data-accent="#e9c58a" aria-label="Muted sage and gold"></button><button class="swatch" data-bg="#536b91" data-accent="#f4ca65" aria-label="Muted blue and gold"></button><button class="swatch" data-bg="#87565a" data-accent="#f7dfbd" aria-label="Dusty rose and cream"></button></div>
                 <div class="tool-actions"><button class="small-button secondary" id="card-flip" type="button">View back ↻</button><button class="small-button primary" id="card-download" type="button">Download PNG ↓</button></div>
               </div>
               <div class="tool-preview"><div class="visiting-card" id="visiting-card"><div class="vc-brand">JAK<span> / </span>CREATIVE STUDIO</div><div><div class="vc-name" id="vc-name">Your Name</div><div class="vc-role" id="vc-role">Creative Professional</div></div><div class="vc-footer"><span id="vc-phone">+91 00000 00000</span><span id="vc-extra">hello@example.com</span></div></div><div class="preview-caption">LIVE PREVIEW <span id="card-side-label">FRONT / 01</span></div></div>
@@ -111,7 +111,7 @@
                 <label for="banner-title">Main headline</label><input id="banner-title" maxlength="42" value="GRAND OPENING!" placeholder="Your banner headline">
                 <label for="banner-subtitle">Supporting text</label><input id="banner-subtitle" maxlength="70" value="Special offers · Great quality · Visit us today" placeholder="Supporting message">
                 <label for="banner-format">Banner format</label><select id="banner-format"><option value="landscape">Landscape · 6 × 3 ft</option><option value="wide">Wide · 8 × 4 ft</option><option value="square">Square · 4 × 4 ft</option></select>
-                <span class="field-label">COLOUR THEME</span><div class="swatches" id="banner-swatches"><button class="swatch selected" data-bg="#173f35" data-fg="#f6f5ec" aria-label="Deep teal and ivory"></button><button class="swatch" data-bg="#1f4d43" data-fg="#e8efc8" aria-label="Green light"></button><button class="swatch" data-bg="#f0d66a" data-fg="#362b4d" aria-label="Yellow plum"></button><button class="swatch" data-bg="#9a4939" data-fg="#fff0d7" aria-label="Terracotta cream"></button></div>
+                <span class="field-label">COLOUR THEME</span><div class="swatches" id="banner-swatches"><button class="swatch selected" data-bg="#344b65" data-fg="#faf7f0" aria-label="Slate navy and ivory"></button><button class="swatch" data-bg="#536b5d" data-fg="#faf7f0" aria-label="Muted sage and ivory"></button><button class="swatch" data-bg="#d9c5a4" data-fg="#344b65" aria-label="Warm sand and slate"></button><button class="swatch" data-bg="#87565a" data-fg="#fff0d7" aria-label="Dusty rose and cream"></button></div>
                 <div class="tool-actions"><button class="small-button primary" id="banner-download" type="button">Download PNG ↓</button><button class="small-button secondary" id="banner-to-enquiry" type="button">Get a print quote ↗</button></div>
               </div>
               <div class="tool-preview banner-preview-wrap"><div class="banner-preview" id="banner-preview"><div class="banner-mini-brand">JAK DESIGNS <span>✳</span></div><div class="banner-title" id="banner-preview-title">GRAND OPENING!</div><div class="banner-subtitle" id="banner-preview-subtitle">Special offers · Great quality · Visit us today</div><div class="banner-bottom">MAKE YOUR MARK / THOOTHUKUDI</div></div><div class="preview-caption">BANNER MOCKUP <span id="banner-ratio-label">6 × 3 FT</span></div></div>
@@ -124,7 +124,7 @@
               <div class="tool-controls">
                 <label for="sticker-text">Sticker text</label><input id="sticker-text" maxlength="18" value="HELLO!" placeholder="Type your sticker text">
                 <label for="sticker-shape">Sticker shape</label><select id="sticker-shape"><option value="round">Circle</option><option value="square">Square</option><option value="pill">Rounded rectangle</option></select>
-                <span class="field-label">COLOUR</span><div class="swatches" id="sticker-swatches"><button class="swatch selected" data-bg="#d8ed77" data-fg="#173f35" aria-label="Lime and deep teal"></button><button class="swatch" data-bg="#173f35" data-fg="#fffef6" aria-label="Deep teal and ivory"></button><button class="swatch" data-bg="#b7d65e" data-fg="#173f35" aria-label="Fresh lime and teal"></button><button class="swatch" data-bg="#dce9f6" data-fg="#244b99" aria-label="Blue light"></button></div>
+                <span class="field-label">COLOUR</span><div class="swatches" id="sticker-swatches"><button class="swatch selected" data-bg="#d9c5a4" data-fg="#344b65" aria-label="Warm sand and slate navy"></button><button class="swatch" data-bg="#344b65" data-fg="#faf7f0" aria-label="Slate navy and ivory"></button><button class="swatch" data-bg="#a85f64" data-fg="#faf7f0" aria-label="Dusty rose and cream"></button><button class="swatch" data-bg="#dbe3ed" data-fg="#536b91" aria-label="Soft blue"></button></div>
                 <div class="tool-actions"><button class="small-button primary" id="sticker-download" type="button">Download PNG ↓</button><button class="small-button secondary" id="sticker-to-enquiry" type="button">Get a print quote ↗</button></div>
               </div>
               <div class="tool-preview sticker-preview-wrap"><div class="sticker-stage"><div id="sticker-preview" class="sticker-shape">HELLO!</div></div><div class="preview-caption">STICKER PREVIEW <span>CUSTOM DESIGN</span></div></div>
@@ -215,3 +215,4 @@
   <footer class="play-footer container"><a href="./">← Back to JAK Designs</a><a href="./#quote">Get a quote ↗</a></footer>
 </body>
 </html>
+
