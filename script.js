@@ -131,7 +131,7 @@
     name: $('#card-name'), role: $('#card-role'), phone: $('#card-phone'), extra: $('#card-extra')
   };
   const cardPreview = $('#visiting-card');
-  const cardState = { bg: '#173f35', accent: '#d8ed77', side: 'front' };
+  const cardState = { bg: '#344b65', accent: '#d9c5a4', side: 'front' };
   const cardText = {
     name: $('#vc-name'), role: $('#vc-role'), phone: $('#vc-phone'), extra: $('#vc-extra')
   };
@@ -203,7 +203,7 @@
   updateCardPreview();
 
   // Banner preview and download
-  const bannerState = { bg: '#173f35', fg: '#f6f5ec', format: 'landscape' };
+  const bannerState = { bg: '#344b65', fg: '#faf7f0', format: 'landscape' };
   function updateBanner() {
     const preview = $('#banner-preview');
     preview.style.background = bannerState.bg;
@@ -251,7 +251,7 @@
   updateBanner();
 
   // Sticker maker
-  const stickerState = { bg: '#d8ed77', fg: '#173f35' };
+  const stickerState = { bg: '#d9c5a4', fg: '#344b65' };
   function updateSticker() {
     const preview = $('#sticker-preview');
     preview.textContent = $('#sticker-text').value.trim() || 'YOUR TEXT';
@@ -272,7 +272,7 @@
     const canvas = document.createElement('canvas');
     canvas.width = shape === 'pill' ? 1200 : 900; canvas.height = 900;
     const ctx = canvas.getContext('2d');
-    ctx.fillStyle = '#f4f0f6'; ctx.fillRect(0, 0, canvas.width, canvas.height);
+    ctx.fillStyle = '#ede7dc'; ctx.fillRect(0, 0, canvas.width, canvas.height);
     const x = shape === 'pill' ? 90 : 100; const y = shape === 'pill' ? 245 : 100;
     const width = shape === 'pill' ? 1020 : 700; const height = shape === 'pill' ? 410 : 700;
     ctx.fillStyle = stickerState.bg;
@@ -385,8 +385,8 @@
           <path data-region="left-leaf-bottom" aria-label="Left lower leaf" d="M28 253 C4 226 17 198 59 203 C61 229 46 246 28 253 Z"/>
           <path data-region="right-leaf-top" aria-label="Right upper leaf" d="M376 151 C399 120 385 91 344 98 C345 126 356 145 376 151 Z"/>
           <path data-region="right-leaf-bottom" aria-label="Right lower leaf" d="M392 253 C416 226 403 198 361 203 C359 229 374 246 392 253 Z"/>
-          <path d="M25 280 Q42 221 52 145 M395 280 Q378 221 368 145" fill="none" stroke="#173f35" stroke-width="3"/>
-          <path d="M43 133 Q52 123 59 108 M40 230 Q49 224 57 210 M377 133 Q368 123 361 108 M380 230 Q371 224 363 210" fill="none" stroke="#173f35" stroke-width="2"/>
+          <path d="M25 280 Q42 221 52 145 M395 280 Q378 221 368 145" fill="none" stroke="#344b65" stroke-width="3"/>
+          <path d="M43 133 Q52 123 59 108 M40 230 Q49 224 57 210 M377 133 Q368 123 361 108 M380 230 Q371 224 363 210" fill="none" stroke="#344b65" stroke-width="2"/>
           <path transform="translate(30 30)" data-region="flower-left" aria-label="Left flower" d="M43 65 C31 49 47 38 56 51 C63 34 82 43 73 59 C92 58 91 78 74 80 C81 97 61 102 55 84 C40 98 26 81 42 72 Z"/>
           <circle transform="translate(30 30)" data-region="flower-left-centre" aria-label="Left flower centre" cx="58" cy="69" r="8"/>
           <!-- Tail -->
@@ -411,11 +411,11 @@
           <ellipse data-region="muzzle-left" aria-label="Left muzzle" cx="235" cy="166" rx="20" ry="16"/>
           <ellipse data-region="muzzle-right" aria-label="Right muzzle" cx="264" cy="166" rx="20" ry="16"/>
           <path data-region="nose" aria-label="Lion nose" d="M241 151 Q250 144 259 151 L250 163 Z"/>
-          <path d="M250 163 Q249 174 239 178 M250 163 Q251 174 261 178" fill="none" stroke="#173f35" stroke-width="3.5"/>
-          <ellipse cx="229" cy="135" rx="4.5" ry="6" fill="#173f35"/><ellipse cx="272" cy="135" rx="4.5" ry="6" fill="#173f35"/>
-          <path d="M222 121 Q230 116 238 121 M264 121 Q272 116 280 121" fill="none" stroke="#173f35" stroke-width="3"/>
-          <path d="M222 159 L204 153 M222 169 L201 171 M279 159 L297 153 M278 169 L299 171" fill="none" stroke="#173f35" stroke-width="2.2"/>
-          <path d="M153 362 H355" fill="none" stroke="#173f35" stroke-width="3"/>
+          <path d="M250 163 Q249 174 239 178 M250 163 Q251 174 261 178" fill="none" stroke="#344b65" stroke-width="3.5"/>
+          <ellipse cx="229" cy="135" rx="4.5" ry="6" fill="#344b65"/><ellipse cx="272" cy="135" rx="4.5" ry="6" fill="#344b65"/>
+          <path d="M222 121 Q230 116 238 121 M264 121 Q272 116 280 121" fill="none" stroke="#344b65" stroke-width="3"/>
+          <path d="M222 159 L204 153 M222 169 L201 171 M279 159 L297 153 M278 169 L299 171" fill="none" stroke="#344b65" stroke-width="2.2"/>
+          <path d="M153 362 H355" fill="none" stroke="#344b65" stroke-width="3"/>
         `
       },
       elephant: {
@@ -425,10 +425,10 @@
           <path data-region="leaf-left-bottom" aria-label="Left lower leaf" d="M35 265 C5 243 14 213 56 216 C62 240 51 258 35 265 Z"/>
           <path data-region="leaf-right-top" aria-label="Right upper leaf" d="M383 126 C406 93 389 69 350 82 C351 105 365 121 383 126 Z"/>
           <path data-region="leaf-right-bottom" aria-label="Right lower leaf" d="M385 265 C415 243 406 213 364 216 C358 240 369 258 385 265 Z"/>
-          <path d="M30 290 Q38 221 53 128 M390 290 Q382 221 367 128" fill="none" stroke="#173f35" stroke-width="3"/>
-          <path d="M40 111 Q52 101 63 94 M38 248 Q49 239 59 228 M380 111 Q368 101 357 94 M382 248 Q371 239 361 228" fill="none" stroke="#173f35" stroke-width="2"/>
+          <path d="M30 290 Q38 221 53 128 M390 290 Q382 221 367 128" fill="none" stroke="#344b65" stroke-width="3"/>
+          <path d="M40 111 Q52 101 63 94 M38 248 Q49 239 59 228 M380 111 Q368 101 357 94 M382 248 Q371 239 361 228" fill="none" stroke="#344b65" stroke-width="2"/>
           <!-- Tail -->
-          <path data-region="tail" aria-label="Elephant tail" d="M320 202 Q354 205 354 240 L353 272 Q362 286 373 278 Q381 267 374 254" fill="none" stroke="#173f35" stroke-width="7" stroke-linecap="round"/>
+          <path data-region="tail" aria-label="Elephant tail" d="M320 202 Q354 205 354 240 L353 272 Q362 286 373 278 Q381 267 374 254" fill="none" stroke="#344b65" stroke-width="7" stroke-linecap="round"/>
           <path data-region="tail-tuft" aria-label="Elephant tail tuft" d="M365 272 Q383 258 390 276 Q395 293 377 300 Q360 300 365 272 Z"/>
           <!-- Four sturdy legs -->
           <path data-region="back-far-leg" aria-label="Back far leg" d="M159 244 L158 329 Q160 350 179 350 L196 346 L198 249 Z"/>
@@ -446,9 +446,9 @@
           <path data-region="head" aria-label="Elephant head" d="M119 139 C137 105 182 99 211 125 C236 148 239 188 218 214 C198 238 161 239 137 217 C112 194 104 164 119 139 Z"/>
           <path data-region="trunk" aria-label="Elephant trunk" d="M181 188 C207 187 220 204 214 225 C210 241 197 252 198 273 C199 291 217 298 230 286 C241 276 239 259 234 247 C258 267 255 299 231 316 C204 334 172 314 174 282 C175 259 190 244 191 224 C191 211 185 206 171 205 Z"/>
           <path data-region="tusk" aria-label="Elephant tusk" d="M125 183 C102 188 104 221 123 229 C141 234 147 210 137 194 Z"/>
-          <circle cx="185" cy="153" r="5.5" fill="#173f35"/>
-          <path d="M146 132 Q164 120 181 130 M73 176 Q93 186 112 179" fill="none" stroke="#173f35" stroke-width="3"/>
-          <path d="M165 357 H350" fill="none" stroke="#173f35" stroke-width="3"/>
+          <circle cx="185" cy="153" r="5.5" fill="#344b65"/>
+          <path d="M146 132 Q164 120 181 130 M73 176 Q93 186 112 179" fill="none" stroke="#344b65" stroke-width="3"/>
+          <path d="M165 357 H350" fill="none" stroke="#344b65" stroke-width="3"/>
         `
       },
       butterfly: {
@@ -459,8 +459,8 @@
           <path data-region="left-leaf-2" aria-label="Left leaf two" d="M42 300 C9 292 6 261 43 250 C58 270 55 289 42 300 Z"/>
           <path data-region="right-leaf-1" aria-label="Right leaf one" d="M377 237 C407 218 402 188 361 188 C356 212 363 229 377 237 Z"/>
           <path data-region="right-leaf-2" aria-label="Right leaf two" d="M378 300 C411 292 414 261 377 250 C362 270 365 289 378 300 Z"/>
-          <path d="M39 326 Q44 273 52 232 M381 326 Q376 273 368 232" fill="none" stroke="#173f35" stroke-width="3"/>
-          <path d="M42 220 Q52 211 60 199 M42 279 Q51 271 57 260 M378 220 Q368 211 360 199 M378 279 Q369 271 363 260" fill="none" stroke="#173f35" stroke-width="2"/>
+          <path d="M39 326 Q44 273 52 232 M381 326 Q376 273 368 232" fill="none" stroke="#344b65" stroke-width="3"/>
+          <path d="M42 220 Q52 211 60 199 M42 279 Q51 271 57 260 M378 220 Q368 211 360 199 M378 279 Q369 271 363 260" fill="none" stroke="#344b65" stroke-width="2"/>
           <path data-region="flower-left" aria-label="Left flower" d="M62 118 C46 98 63 82 76 100 C89 80 107 97 91 115 C111 124 99 145 81 134 C71 155 49 143 62 126 Z"/>
           <circle data-region="flower-left-centre" aria-label="Left flower centre" cx="78" cy="119" r="9"/>
           <path data-region="flower-right" aria-label="Right flower" d="M340 118 C324 98 341 82 354 100 C367 80 385 97 369 115 C389 124 377 145 359 134 C349 155 327 143 340 126 Z"/>
@@ -478,9 +478,9 @@
           <!-- Central body and visible six legs -->
           <ellipse data-region="butterfly-body" aria-label="Butterfly body" cx="200" cy="213" rx="13" ry="66"/>
           <circle data-region="butterfly-head" aria-label="Butterfly head" cx="200" cy="137" r="18"/>
-          <path d="M193 121 Q164 73 144 82 M207 121 Q236 73 256 82" fill="none" stroke="#173f35" stroke-width="3.5" stroke-linecap="round"/>
-          <path d="M191 244 Q174 260 166 291 M195 249 Q185 270 184 299 M199 250 L198 305 M201 250 L202 305 M205 249 Q215 270 216 299 M209 244 Q226 260 234 291" fill="none" stroke="#173f35" stroke-width="3" stroke-linecap="round"/>
-          <path d="M166 291 L159 298 M184 299 L178 306 M198 305 L192 311 M202 305 L208 311 M216 299 L222 306 M234 291 L241 298" fill="none" stroke="#173f35" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M193 121 Q164 73 144 82 M207 121 Q236 73 256 82" fill="none" stroke="#344b65" stroke-width="3.5" stroke-linecap="round"/>
+          <path d="M191 244 Q174 260 166 291 M195 249 Q185 270 184 299 M199 250 L198 305 M201 250 L202 305 M205 249 Q215 270 216 299 M209 244 Q226 260 234 291" fill="none" stroke="#344b65" stroke-width="3" stroke-linecap="round"/>
+          <path d="M166 291 L159 298 M184 299 L178 306 M198 305 L192 311 M202 305 L208 311 M216 299 L222 306 M234 291 L241 298" fill="none" stroke="#344b65" stroke-width="2.5" stroke-linecap="round"/>
         `
       },
       parrot: {
@@ -491,14 +491,14 @@
           <path data-region="left-lower-leaf" aria-label="Left lower leaf" d="M44 277 C10 260 14 230 57 222 C72 245 64 266 44 277 Z"/>
           <path data-region="right-leaf" aria-label="Right tropical leaf" d="M382 188 C412 156 397 121 354 132 C350 160 363 179 382 188 Z"/>
           <path data-region="right-lower-leaf" aria-label="Right lower leaf" d="M377 280 C410 258 404 229 362 222 C348 246 357 267 377 280 Z"/>
-          <path d="M35 300 Q43 238 59 193 M385 300 Q377 238 361 190" fill="none" stroke="#173f35" stroke-width="3"/>
-          <path d="M38 178 Q50 166 66 153 M42 259 Q54 250 65 239 M382 168 Q370 158 354 148 M378 258 Q366 249 355 238" fill="none" stroke="#173f35" stroke-width="2"/>
+          <path d="M35 300 Q43 238 59 193 M385 300 Q377 238 361 190" fill="none" stroke="#344b65" stroke-width="3"/>
+          <path d="M38 178 Q50 166 66 153 M42 259 Q54 250 65 239 M382 168 Q370 158 354 148 M378 258 Q366 249 355 238" fill="none" stroke="#344b65" stroke-width="2"/>
           <!-- Tail feathers -->
           <path data-region="tail-feather-left" aria-label="Left tail feather" d="M173 232 C125 263 101 315 116 354 C157 341 184 293 193 243 Z"/>
           <path data-region="tail-feather-middle" aria-label="Middle tail feather" d="M190 234 C162 291 170 343 199 365 C225 326 218 278 205 235 Z"/>
           <path data-region="tail-feather-right" aria-label="Right tail feather" d="M204 227 C224 278 257 313 291 311 C289 270 251 231 216 210 Z"/>
           <!-- Legs and feet gripping branch -->
-          <path d="M182 258 L176 316 M219 254 L228 316" fill="none" stroke="#173f35" stroke-width="7" stroke-linecap="round"/>
+          <path d="M182 258 L176 316 M219 254 L228 316" fill="none" stroke="#344b65" stroke-width="7" stroke-linecap="round"/>
           <path data-region="left-foot" aria-label="Parrot left foot" d="M176 309 C159 303 151 316 164 325 L183 326 M176 316 L163 337 M176 316 L189 334"/>
           <path data-region="right-foot" aria-label="Parrot right foot" d="M228 309 C245 302 254 315 241 325 L221 326 M228 316 L241 337 M228 316 L215 334"/>
           <path data-region="branch" aria-label="Perch branch" d="M86 337 Q180 326 323 338 L328 350 Q199 344 89 353 Z"/>
@@ -507,7 +507,7 @@
           <!-- Body and wing -->
           <path data-region="body" aria-label="Parrot body" d="M153 146 C158 104 198 84 231 104 C270 127 279 185 254 232 C235 267 191 279 163 251 C137 226 137 180 153 146 Z"/>
           <path data-region="wing" aria-label="Parrot wing" d="M158 176 C182 138 230 137 247 175 C259 207 229 238 190 241 C164 232 145 204 158 176 Z"/>
-          <path d="M169 195 Q198 167 232 185 M169 212 Q202 190 237 207 M177 228 Q205 211 226 224" fill="none" stroke="#173f35" stroke-width="2.5"/>
+          <path d="M169 195 Q198 167 232 185 M169 212 Q202 190 237 207 M177 228 Q205 211 226 224" fill="none" stroke="#344b65" stroke-width="2.5"/>
           <!-- Head, crest and beak -->
           <path data-region="head" aria-label="Parrot head" d="M164 112 C164 72 197 52 229 65 C254 75 266 106 253 135 C242 159 212 169 188 154 C171 144 163 129 164 112 Z"/>
           <path data-region="crest-one" aria-label="Parrot crest feather one" d="M178 75 C154 35 169 23 190 66 Z"/>
@@ -516,7 +516,7 @@
           <path data-region="upper-beak" aria-label="Parrot upper beak" d="M246 111 C285 88 313 104 300 132 C290 154 266 157 245 139 Z"/>
           <path data-region="lower-beak" aria-label="Parrot lower beak" d="M247 137 Q277 151 286 170 Q259 173 243 147 Z"/>
           <path data-region="eye-ring" aria-label="Parrot eye ring" d="M221 94 C235 83 249 96 246 109 C243 124 225 125 217 112 Z"/>
-          <circle cx="234" cy="105" r="5.5" fill="#173f35"/><circle cx="236" cy="103" r="2" fill="#fff"/>
+          <circle cx="234" cy="105" r="5.5" fill="#344b65"/><circle cx="236" cy="103" r="2" fill="#fff"/>
         `
       },
       peacock: {
@@ -527,8 +527,8 @@
           <path data-region="left-leaf-two" aria-label="Left leaf two" d="M40 290 C6 278 8 245 49 238 C67 259 59 279 40 290 Z"/>
           <path data-region="right-leaf-one" aria-label="Right leaf one" d="M384 219 C413 190 402 160 361 162 C355 186 366 207 384 219 Z"/>
           <path data-region="right-leaf-two" aria-label="Right leaf two" d="M380 290 C414 278 412 245 371 238 C353 259 361 279 380 290 Z"/>
-          <path d="M35 314 Q42 258 57 215 M385 314 Q378 258 363 215" fill="none" stroke="#173f35" stroke-width="3"/>
-          <path d="M39 200 Q50 190 65 180 M41 276 Q52 266 63 253 M381 200 Q370 190 355 180 M379 276 Q368 266 357 253" fill="none" stroke="#173f35" stroke-width="2"/>
+          <path d="M35 314 Q42 258 57 215 M385 314 Q378 258 363 215" fill="none" stroke="#344b65" stroke-width="3"/>
+          <path d="M39 200 Q50 190 65 180 M41 276 Q52 266 63 253 M381 200 Q370 190 355 180 M379 276 Q368 266 357 253" fill="none" stroke="#344b65" stroke-width="2"/>
           <!-- Large fan of individual tail feathers -->
           <path data-region="fan-feather-1" aria-label="Peacock tail feather one" d="M198 235 C119 207 58 160 67 104 C111 107 174 160 212 223 Z"/>
           <path data-region="fan-feather-2" aria-label="Peacock tail feather two" d="M199 225 C145 157 117 91 148 47 C185 76 208 153 218 222 Z"/>
@@ -558,11 +558,11 @@
           <path data-region="crest-two" aria-label="Peacock crest two" d="M222 87 Q221 45 234 30 Q244 56 230 90 Z"/>
           <path data-region="crest-three" aria-label="Peacock crest three" d="M232 91 Q258 58 271 63 Q260 86 239 100 Z"/>
           <path data-region="beak" aria-label="Peacock beak" d="M244 111 L265 119 L245 128 Z"/>
-          <circle cx="230" cy="106" r="4.5" fill="#173f35"/>
-          <path d="M204 299 L200 345 M231 298 L239 345" fill="none" stroke="#173f35" stroke-width="5" stroke-linecap="round"/>
+          <circle cx="230" cy="106" r="4.5" fill="#344b65"/>
+          <path d="M204 299 L200 345 M231 298 L239 345" fill="none" stroke="#344b65" stroke-width="5" stroke-linecap="round"/>
           <path data-region="left-foot" aria-label="Peacock left foot" d="M200 340 L185 353 L202 350 L211 361 M200 340 L204 358"/>
           <path data-region="right-foot" aria-label="Peacock right foot" d="M239 340 L226 354 L242 350 L252 361 M239 340 L243 358"/>
-          <path d="M160 369 H275" fill="none" stroke="#173f35" stroke-width="3"/>
+          <path d="M160 369 H275" fill="none" stroke="#344b65" stroke-width="3"/>
         `
       },
       tiger: {
@@ -573,8 +573,8 @@
           <path data-region="left-leaf-bottom" aria-label="Left lower leaf" d="M35 279 C6 257 15 226 57 229 C63 253 52 271 35 279 Z"/>
           <path data-region="right-leaf-top" aria-label="Right upper leaf" d="M385 144 C413 111 397 83 353 91 C351 119 367 138 385 144 Z"/>
           <path data-region="right-leaf-bottom" aria-label="Right lower leaf" d="M384 279 C413 257 404 226 362 229 C356 253 367 271 384 279 Z"/>
-          <path d="M33 306 Q43 224 61 142 M387 306 Q377 224 359 142" fill="none" stroke="#173f35" stroke-width="3"/>
-          <path d="M38 126 Q52 113 69 103 M36 264 Q49 253 62 240 M382 126 Q368 113 351 103 M384 264 Q371 253 358 240" fill="none" stroke="#173f35" stroke-width="2"/>
+          <path d="M33 306 Q43 224 61 142 M387 306 Q377 224 359 142" fill="none" stroke="#344b65" stroke-width="3"/>
+          <path d="M38 126 Q52 113 69 103 M36 264 Q49 253 62 240 M382 126 Q368 113 351 103 M384 264 Q371 253 358 240" fill="none" stroke="#344b65" stroke-width="2"/>
           <!-- Curved tail -->
           <path data-region="tail" aria-label="Tiger tail" d="M116 208 C82 217 71 192 83 161 C96 127 80 112 61 126 C45 138 29 121 42 106 C61 83 96 101 106 127 C122 169 96 184 138 184 Z"/>
           <path data-region="tail-tip" aria-label="Tiger tail tip" d="M41 109 Q25 92 36 79 Q49 70 56 88 Q72 73 79 88 Q79 106 56 119 Z"/>
@@ -598,11 +598,11 @@
           <ellipse data-region="muzzle-left" aria-label="Tiger left muzzle" cx="319" cy="184" rx="22" ry="19"/>
           <ellipse data-region="muzzle-right" aria-label="Tiger right muzzle" cx="350" cy="184" rx="22" ry="19"/>
           <path data-region="nose" aria-label="Tiger nose" d="M326 165 Q336 157 346 165 L336 179 Z"/>
-          <circle cx="310" cy="145" r="5" fill="#173f35"/><circle cx="356" cy="145" r="5" fill="#173f35"/>
+          <circle cx="310" cy="145" r="5" fill="#344b65"/><circle cx="356" cy="145" r="5" fill="#344b65"/>
           <!-- Tiger stripes: outline details remain visible after colouring -->
-          <path d="M119 174 Q137 186 145 207 M151 153 Q162 176 158 194 M186 153 Q178 178 190 199 M222 158 Q211 184 225 204 M254 173 Q238 196 253 218 M285 132 Q300 143 300 157 M328 111 Q321 130 326 145 M359 119 Q346 137 350 151 M281 182 Q298 192 305 204" fill="none" stroke="#173f35" stroke-width="5" stroke-linecap="round"/>
-          <path d="M336 179 Q335 194 324 198 M336 179 Q338 194 350 198" fill="none" stroke="#173f35" stroke-width="3.5"/>
-          <path d="M105 365 H352" fill="none" stroke="#173f35" stroke-width="3"/>
+          <path d="M119 174 Q137 186 145 207 M151 153 Q162 176 158 194 M186 153 Q178 178 190 199 M222 158 Q211 184 225 204 M254 173 Q238 196 253 218 M285 132 Q300 143 300 157 M328 111 Q321 130 326 145 M359 119 Q346 137 350 151 M281 182 Q298 192 305 204" fill="none" stroke="#344b65" stroke-width="5" stroke-linecap="round"/>
+          <path d="M336 179 Q335 194 324 198 M336 179 Q338 194 350 198" fill="none" stroke="#344b65" stroke-width="3.5"/>
+          <path d="M105 365 H352" fill="none" stroke="#344b65" stroke-width="3"/>
         `
       }
     };
@@ -621,7 +621,7 @@
     let activeHue = 74;
     let activeSaturation = 72;
     let activeLightness = 65;
-    let activeColour = '#d8ed77';
+    let activeColour = '#d9c5a4';
 
     function hslToHex(h, s, l) {
       s /= 100; l /= 100;
@@ -664,7 +664,7 @@
       selectedAnimal = name;
       history.length = 0;
       const item = animals[name];
-      colouringSvg.innerHTML = `<g fill="#fffdf4" stroke="#173f35" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round">${item.svg}</g>`;
+      colouringSvg.innerHTML = `<g fill="#fffdf4" stroke="#344b65" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round">${item.svg}</g>`;
       colouringSvg.querySelectorAll('[data-region]').forEach(region => {
         region.setAttribute('fill', '#fffdf4');
         region.setAttribute('tabindex', '0');
@@ -760,7 +760,7 @@
         const context = canvas.getContext('2d');
         context.fillStyle = '#fffdf4'; context.fillRect(0, 0, 1200, 1200);
         context.drawImage(image, 75, 45, 1050, 1050);
-        context.fillStyle = '#173f35'; context.textAlign = 'center';
+        context.fillStyle = '#344b65'; context.textAlign = 'center';
         context.font = '600 24px Inter, Arial, sans-serif';
         context.fillText(`JAK DESIGNS · ${animals[selectedAnimal].label} COLOURING`, 600, 1165);
         URL.revokeObjectURL(svgUrl);
@@ -791,3 +791,4 @@
     revealItems.forEach(item => observer.observe(item));
   }
 })();
+
