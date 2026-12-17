@@ -280,11 +280,11 @@
   }
   function drawSnake() {
     if (!ctx) return;
-    ctx.fillStyle = '#173f35'; ctx.fillRect(0, 0, canvas.width, canvas.height);
+    ctx.fillStyle = '#344b65'; ctx.fillRect(0, 0, canvas.width, canvas.height);
     ctx.strokeStyle = '#ffffff0c'; ctx.lineWidth = 1;
     for (let i = 1; i < gridSize; i++) { ctx.beginPath(); ctx.moveTo(i * cellSize, 0); ctx.lineTo(i * cellSize, canvas.height); ctx.stroke(); ctx.beginPath(); ctx.moveTo(0, i * cellSize); ctx.lineTo(canvas.width, i * cellSize); ctx.stroke(); }
-    if (food) { ctx.fillStyle = '#b7d65e'; ctx.beginPath(); ctx.arc((food.x + .5) * cellSize, (food.y + .5) * cellSize, cellSize * .31, 0, Math.PI * 2); ctx.fill(); }
-    snake.forEach((part, index) => { ctx.fillStyle = index === 0 ? '#d8ed77' : '#8ab36c'; rounded(part.x * cellSize + 2, part.y * cellSize + 2, cellSize - 4, cellSize - 4, 5); });
+    if (food) { ctx.fillStyle = '#d88e94'; ctx.beginPath(); ctx.arc((food.x + .5) * cellSize, (food.y + .5) * cellSize, cellSize * .31, 0, Math.PI * 2); ctx.fill(); }
+    snake.forEach((part, index) => { ctx.fillStyle = index === 0 ? '#d9c5a4' : '#8fa99a'; rounded(part.x * cellSize + 2, part.y * cellSize + 2, cellSize - 4, cellSize - 4, 5); });
   }
   function rounded(x, y, w, h, r) { ctx.beginPath(); ctx.moveTo(x+r,y);ctx.arcTo(x+w,y,x+w,y+h,r);ctx.arcTo(x+w,y+h,x,y+h,r);ctx.arcTo(x,y+h,x,y,r);ctx.arcTo(x,y,x+w,y,r);ctx.closePath();ctx.fill(); }
   function updateSnakeScore() { $('#snake-score').textContent = String(snakePoints); }
@@ -340,3 +340,4 @@
   // Keep each game's reset control bound once; preserve arcade points and score history.
   setGame('ttt');
 })();
+
